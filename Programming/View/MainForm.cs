@@ -17,6 +17,7 @@ namespace Programming
         {
             InitializeComponent();
             LoadEnums();
+            LoadSeasons();
         }
 
         private Dictionary<string, Type> enumTypes = new Dictionary<string, Type>()
@@ -29,6 +30,9 @@ namespace Programming
             {"Weekday", typeof(Weekday) }
         };
 
+        /// <summary>
+        /// заполнение левого лист бокса
+        /// </summary>
         private void LoadEnums()
         {
             EnumsListBox.Items.Clear();
@@ -58,13 +62,81 @@ namespace Programming
                     ValuesListBox.SelectedIndex = 0;
             }
         }
-
+        /// <summary>
+        /// обработчик правого лист бокса(чтобы в текст боксе выводилось соотв-ее числовое значение)
+        /// </summary>
         private void ValuesListBox_SelectedIndexChanged(object sender, EventArgs e)
         {
             if (ValuesListBox.SelectedItem != null)
             {
                 int intValue = (int)ValuesListBox.SelectedItem;
                 IntValueTextBox.Text = intValue.ToString();
+            }
+        }
+
+        /// <summary>
+        /// обработчик кнопки Parse
+        /// </summary>
+
+        private void btnParse_Click(object sender, EventArgs e)
+        {
+            string input = tbParseInput.Text.Trim();
+
+            if (string.IsNullOrEmpty(input))
+            {
+                tbParseResult.Text = "Введите название дня недели";
+                return;
+            }
+            if (Enum.TryParse(input, true, out Weekday result)) //true игнорирует регистр
+            {
+                int numericValue = (int)result + 1;
+                tbParseResult.Text = $"Это день недели ({result} = {numericValue})";
+            }
+            else
+            {
+                tbParseResult.Text = "Нет такого дня недели";
+            }
+        }
+
+        /// <summary>
+        /// заполнение ComboBox временами года
+        /// </summary>
+        private void LoadSeasons()
+        {
+            Array seasons = Enum.GetValues(typeof(Season));
+            foreach (var season in seasons)
+            {
+                cbSeason.Items.Add(season);
+            }
+            cbSeason.SelectedIndex = 0;
+
+        }
+
+        /// <summary>
+        /// обработчик кнопки Go!
+        /// </summary>
+        private void btnGo_Click(object sender, EventArgs e)
+        {
+            if (cbSeason.SelectedItem == null) return;
+
+            Season selectedSeason = (Season)cbSeason.SelectedItem;
+
+            switch (selectedSeason)
+            {
+                case Season.Summer:
+                    MessageBox.Show("Ура! Солнце!", "Сезон");
+                    break;
+                case Season.Autumn:
+                    BackColor = ColorTranslator.FromHtml("#e29c45");
+                    break;
+                case Season.Winter:
+                    MessageBox.Show("Бррр! Холодно!", "Сезон");
+                    break;
+                case Season.Spring:
+                    BackColor = ColorTranslator.FromHtml("#559c45");
+                    break;
+                default:
+                    break;
             }
         }
 
