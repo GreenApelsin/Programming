@@ -14,7 +14,7 @@ namespace Programming2.Model
         /// <param name="rectangle1">первый прямоуг-к</param>
         /// <param name="rectangle2">второй прямоуг-к</param>
         /// <returns></returns>
-        public static bool IsCollision(Rectangle rectangle1, Rectangle rectangle2)
+        public static bool IsCollision(Model.Rectangle rectangle1, Model.Rectangle rectangle2)
         {
             float dx = Math.Abs(rectangle1.Center.X - rectangle2.Center.X);
             float dy = Math.Abs(rectangle1.Center.Y - rectangle2.Center.Y);

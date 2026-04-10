@@ -65,6 +65,7 @@
     <Compile Include="Model\Flight.cs" />
     <Compile Include="Model\Geometry\Point2D.cs" />
     <Compile Include="Model\Geometry\Rectangle.cs" />
+    <Compile Include="Model\Geometry\RectangleFactory.cs" />
     <Compile Include="Model\Geometry\Ring.cs" />
     <Compile Include="Model\Song.cs" />
     <Compile Include="Model\Time.cs" />

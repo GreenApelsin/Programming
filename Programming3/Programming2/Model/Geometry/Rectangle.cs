@@ -7,10 +7,42 @@ using System.Threading.Tasks;
 
 namespace Programming2.Model
 {
-    internal class Rectangle
+    public class Rectangle
     {
         private float _lenght;
         private float _width;
+
+        private float _x;
+
+        /// <summary>
+        /// координата X(неотрицательная, только для чтения)
+        /// </summary>
+        public float X
+        {
+            get { return _x; }
+            set
+            {
+                if (value < 0)
+                    throw new ArgumentException("X не может быть отрицательным");
+                _x = value;
+            }
+        }
+
+        private float _y;
+
+        /// <summary>
+        /// координата Y(неотрицательная, только для чтения)
+        /// </summary>
+        public float Y
+        {
+            get { return _y; }
+            set
+            {
+                if (value < 0)
+                    throw new ArgumentException("Y не может быть отрицательным");
+                _y = value;
+            }
+        }
 
         /// <summary>
         /// Длина прямоугольника(положительная) ч/з открытые свойства и созданный метод
@@ -55,7 +87,7 @@ namespace Programming2.Model
         /// <summary>
         /// Инициализация всех полей класса(через проверки из свойств)
         /// </summary>
-        /// <param name="lenght">Длина</param>
+        /// <param name="lenght">Длина(которая высота)</param>
         /// <param name="width">Ширина</param>
         /// <param name="color">Цвет</param>
         public Rectangle(float lenght, float width, string color)
@@ -63,18 +95,39 @@ namespace Programming2.Model
             Length = lenght;
             Width = width;
             this.color = color;
-  
+
+
             _allRectanglesCount++; //увеличение счётчика при каждом вызове
             _id = _allRectanglesCount; // уникальный номер
         }
 
+        /// <summary>
+        /// конструктор, инициализирующий прямоугольник
+        /// </summary>
+        /// <param name="x">координата x</param>
+        /// <param name="y">координата y</param>
+        /// <param name="width">ширина</param>
+        /// <param name="height">высота</param>
+        /// <param name="color">цвет</param>
+        public Rectangle(float x, float y, float width, float height, string color)
+        {
+            X = x;
+            Y = y;
+            Width = width;
+            Length = height;
+            this.color = color;
+
+
+            _allRectanglesCount++; //увеличение счётчика при каждом вызове
+            _id = _allRectanglesCount; // уникальный номер
+        }
 
         /// <summary>
         /// Центр прямоугольника
         /// </summary>
         public Point2D Center
         {
-            get { return new Point2D( Length/ 2,  Width/ 2); }
+            get { return new Point2D(X + Width/ 2, Y + Length / 2); }
         }
 
 
@@ -93,7 +146,12 @@ namespace Programming2.Model
             get { return _allRectanglesCount; }
         }
 
+
         private int _id;
+
+        /// <summary>
+        /// айди прямоугольника ч/з открытые свойства
+        /// </summary>
         public int Id
         {
             get { return _id; }
