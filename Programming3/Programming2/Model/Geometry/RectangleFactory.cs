@@ -10,6 +10,12 @@ namespace Programming2.Model.Geometry
     {
         private static Random random = new Random();
 
+        /// <summary>
+        /// Создаёт прямоугольник со случайными координатами и размерами.
+        /// </summary>
+        /// <param name="canvasWidth">Ширина области (канвы), в которой будет размещён прямоугольник.</param>
+        /// <param name="canvasHeight">Высота области (канвы).</param>
+        /// <returns>Новый экземпляр прямоугольника с зелёным цветом.</returns>
         public static Rectangle Randomize(int canvasWidth, int canvasHeight)
         {
             int x = random.Next(20, canvasWidth - 100);

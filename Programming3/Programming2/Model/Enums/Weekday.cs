@@ -7,10 +7,10 @@ using System.Threading.Tasks;
 namespace Programming2.Model.Enums
 {
 
-        /// <summary>
-        /// дни недели
-        /// </summary>
-        public enum Weekday
+    /// <summary>
+    /// Перечисление дней недели.
+    /// </summary>
+    public enum Weekday
         {
             Monday,
             Tuesday,

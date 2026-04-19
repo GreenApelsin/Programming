@@ -9,22 +9,22 @@ namespace Programming2.Model
     internal class Song
     {
         /// <summary>
-        /// Название песни
+        /// Название песни.
         /// </summary>
         public string name { get; set; }
 
         /// <summary>
-        /// Исполнитель
+        /// Исполнитель.
         /// </summary>
         public string singer { get; set; }
 
         /// <summary>
-        /// Настроение песни
+        /// Настроение песни.
         /// </summary>
         public string vibe { get; set; }
 
         /// <summary>
-        /// Создание конструктора без аргументов, для возможности создания объектов без инициализации полей
+        /// Создаёт экземпляр класса <see cref="Song"/> без инициализации полей.
         /// </summary>
         public Song()
         {
@@ -32,7 +32,7 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Инициализация всех полей класса(через проверки из свойств)
+        /// Создаёт экземпляр класса <see cref="Song"/>
         /// </summary>
         /// <param name="name">Название песни</param>
         /// <param name="singer">Исполнитель</param>

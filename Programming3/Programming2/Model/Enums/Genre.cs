@@ -7,10 +7,10 @@ using System.Threading.Tasks;
 namespace Programming2.Model.Enums
 {
 
-        /// <summary>
-        /// жанры кино
-        /// </summary>
-        public enum Genre
+    /// <summary>
+    /// Перечисление жанров кино.
+    /// </summary>
+    public enum Genre
         {
             Comedy,
             Drama,

@@ -11,7 +11,7 @@ namespace Programming2.Model
         private Point2D _center;
 
         /// <summary>
-        /// Центр кооридинат
+        /// Центр кооридинат.
         /// </summary>
         public Point2D Center 
         { 
@@ -21,7 +21,7 @@ namespace Programming2.Model
 
         private float _outerRadius;
         /// <summary>
-        /// Внешний радиус с проверкой на положительное значение и сравнением с внутренним радиусом
+        /// Внешний радиус с проверкой на положительное значение и сравнением с внутренним радиусом.
         /// </summary>
         public float OuterRadius
         {
@@ -36,7 +36,7 @@ namespace Programming2.Model
 
         private float _innerRadius;
         /// <summary>
-        /// Внутренний радиус с проверкой на положительное значение и сравнением с внешним радиусом
+        /// Внутренний радиус с проверкой на положительное значение и сравнением с внешним радиусом.
         /// </summary>
         public float InnerRadius
         {
@@ -50,7 +50,7 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Площадь кольца (вычисляется как площадь круга внешнего радиуса минус площадь круга внутреннего, умножить на пи)
+        /// Площадь кольца (вычисляется как площадь круга внешнего радиуса минус площадь круга внутреннего, умножить на пи).
         /// </summary>
         public float Area 
         {
@@ -59,7 +59,7 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Конструктор класса Ring
+        /// Создаёт экземпляр класса <see cref="Ring"/>
         /// </summary>
         public Ring(Point2D center, float outerRadius, float innerRadius)
         {

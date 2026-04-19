@@ -7,10 +7,10 @@ using System.Threading.Tasks;
 namespace Programming2.Model.Enums
 {
 
-        /// <summary>
-        /// цвета
-        /// </summary>
-        public enum Color
+    /// <summary>
+    /// Перечисление цветов.
+    /// </summary>
+    public enum Color
         {
             Red,
             Green,

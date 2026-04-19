@@ -8,10 +8,14 @@ namespace Programming2.Model
 {
     internal class Time
     {
+
+        /// <summary>
+        /// Часы.
+        /// </summary>
         private int _hour;
 
         /// <summary>
-        /// Часы(от 0 до 23) ч/з открытые свойства и созданный метод
+        /// Возвращает и задаёт часы(от 0 до 23).
         /// </summary>
         public int Hour 
         {
@@ -22,10 +26,14 @@ namespace Programming2.Model
                 _hour = value;
             }
         }
+
+        /// <summary>
+        /// Минуты.
+        /// </summary>
         private int _minute;
 
         /// <summary>
-        /// Минуты(от 0 до 59) ч/з открытые свойства и созданный метод
+        /// Возвращает и задаёт минуты(от 0 до 59).
         /// </summary>
         public int Minute
         {
@@ -36,10 +44,14 @@ namespace Programming2.Model
                 _minute = value;
             }
         }
+
+        /// <summary>
+        /// Секунды.
+        /// </summary>
         private int _second;
 
         /// <summary>
-        /// Секунды (от 0 до 59) ч/з открытые свойства и созданный метод
+        /// Возвращает и задаёт секунды (от 0 до 59).
         /// </summary>
         public int Second
         {
@@ -52,7 +64,7 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Создание конструктора без аргументов, для возможности создания объектов без инициализации полей.
+        /// Создаёт экземпляр класса <see cref="Time"/> без инициализации полей.
         /// </summary>
         public Time()
         {
@@ -60,7 +72,7 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Инициализация всех полей класса(через проверки из свойств)
+        /// Создаёт экземпляр класса <see cref="Time"/>
         /// </summary>
         /// <param name="hour">Часы</param>
         /// <param name="minute">Минуты</param>

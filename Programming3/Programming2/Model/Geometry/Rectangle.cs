@@ -9,13 +9,26 @@ namespace Programming2.Model
 {
     public class Rectangle
     {
-        private float _lenght;
+
+        /// <summary>
+        /// Длина прямоугольника.
+        /// </summary>
+        private float _length;
+
+        /// <summary>
+        /// Ширина прямоугольника.
+        /// </summary>
         private float _width;
 
+
+
+        /// <summary>
+        /// Координата x прямоугольника.
+        /// </summary>
         private float _x;
 
         /// <summary>
-        /// координата X(неотрицательная, только для чтения)
+        /// Возвращает и задаёт координату X(неотрицательная).
         /// </summary>
         public float X
         {
@@ -31,7 +44,7 @@ namespace Programming2.Model
         private float _y;
 
         /// <summary>
-        /// координата Y(неотрицательная, только для чтения)
+        /// Возвращает и задаёт координату Y(неотрицательная).
         /// </summary>
         public float Y
         {
@@ -45,20 +58,20 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Длина прямоугольника(положительная) ч/з открытые свойства и созданный метод
+        /// Возвращает и задаёт длину прямоугольника ч/з открытые свойства и созданный метод.
         /// </summary>
         public float Length
         { 
-            get { return _lenght; } 
+            get { return _length; } 
             set
             {
                 Validator.AssertOnPositiveValue(value, nameof(Length));
-                _lenght = value;
+                _length = value;
             }
         }
 
         /// <summary>
-        /// Ширина прямоугольника(положительная) ч/з открытые свойства и созданный метод
+        /// Возвращает и задаёт ширину прямоугольника ч/з открытые свойства и созданный метод.
         /// </summary>
         public float Width
         { 
@@ -72,12 +85,12 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Цвет прямоугольника(автосвойство)
+        /// Возвращает и задаёт цвет прямоугольника(автосвойство).
         /// </summary>
         public string color { get; set; }
 
         /// <summary>
-        /// Создание конструктора без аргументов, для возможности создания объектов без инициализации полей.
+        /// Создаёт экземпляр класса <see cref="Rectangle"/> без инициализации полей.
         /// </summary>
         public Rectangle()
         {
@@ -85,14 +98,14 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Инициализация всех полей класса(через проверки из свойств)
+        /// Создаёт экземпляр класса <see cref="Rectangle"/>
         /// </summary>
-        /// <param name="lenght">Длина(которая высота)</param>
+        /// <param name="length">Длина</param>
         /// <param name="width">Ширина</param>
         /// <param name="color">Цвет</param>
-        public Rectangle(float lenght, float width, string color)
+        public Rectangle(float length, float width, string color)
         {
-            Length = lenght;
+            Length = length;
             Width = width;
             this.color = color;
 
@@ -102,7 +115,7 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// конструктор, инициализирующий прямоугольник
+        /// Создаёт экземпляр класса <see cref="Rectangle"/>
         /// </summary>
         /// <param name="x">координата x</param>
         /// <param name="y">координата y</param>
@@ -123,7 +136,7 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Центр прямоугольника
+        /// Возвращает центр прямоугольника.
         /// </summary>
         public Point2D Center
         {
@@ -131,15 +144,13 @@ namespace Programming2.Model
         }
 
 
-
-
         /// <summary>
-        /// закрытое статическое поле для подсчета всех существующих прямоугольников
+        /// Закрытое статическое поле для подсчета всех существующих прямоугольников.
         /// </summary>
         private static int _allRectanglesCount;
 
         /// <summary>
-        /// открытое статическое свойство
+        /// Возвращает количество созданных прямоугольников.
         /// </summary>
         public static int AllRectanglesCount
         {
@@ -150,7 +161,7 @@ namespace Programming2.Model
         private int _id;
 
         /// <summary>
-        /// айди прямоугольника ч/з открытые свойства
+        /// Возвращает уникальный идентификатор прямоугольника.
         /// </summary>
         public int Id
         {

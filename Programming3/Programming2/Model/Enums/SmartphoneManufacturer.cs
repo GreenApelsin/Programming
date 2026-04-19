@@ -6,9 +6,10 @@ using System.Threading.Tasks;
 
 namespace Programming2.Model.Enums
 {
-        /// производители смартфонов
-        /// </summary>
-        public enum SmartphoneManufacturer
+    /// <summary>
+    /// Перечисление производителей смартфонов.
+    /// </summary>
+    public enum SmartphoneManufacturer
         {
             Apple,
             Samsung,

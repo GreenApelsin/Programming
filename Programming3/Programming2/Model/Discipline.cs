@@ -9,14 +9,14 @@ namespace Programming2.Model
     internal class Discipline
     {
         /// <summary>
-        /// Название дисциплины
+        /// Название дисциплины.
         /// </summary>
         public string name { get; set; }
 
         private int _grade;
 
         /// <summary>
-        /// Оценка за дисциплину(от 2 до 5) ч/з открытые свойства и созданный метод
+        /// Оценка за дисциплину(от 2 до 5).
         /// </summary>
         public int Grade
         {
@@ -30,7 +30,7 @@ namespace Programming2.Model
         private int _semester;
 
         /// <summary>
-        /// Номер семестра(положительный) ч/з открытые свойства и созданный метод
+        /// Номер семестра(положительный).
         /// </summary>
         public int Semester
         {
@@ -43,7 +43,7 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Создание конструктора без аргументов, для возможности создания объектов без инициализации полей
+        /// Создаёт экземпляр класса <see cref="Discipline"/> без инициализации полей.
         /// </summary>
         public Discipline()
         {
@@ -51,7 +51,7 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Инициализация всех полей класса(через проверки из свойств)
+        /// Создаёт экземпляр класса <see cref="Discipline"/>
         /// </summary>
         /// <param name="name">Название дисциплины</param>
         /// <param name="grade">Оценка</param>

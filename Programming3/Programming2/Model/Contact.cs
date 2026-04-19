@@ -9,11 +9,13 @@ namespace Programming3.Model
     internal class Contact
     {
 
-
+        /// <summary>
+        /// Имя контакта.
+        /// </summary>
         private string _name;
 
         /// <summary>
-        /// Имя контакта ч/з открытые свойства и созданный метод
+        /// Возвращает и задаёт имя контакта.
         /// </summary>
         /// 
         public string Name 
@@ -26,10 +28,13 @@ namespace Programming3.Model
             }
         }
 
+        /// <summary>
+        /// Фамилия контакта.
+        /// </summary>
         private string _surname;
 
         /// <summary>
-        /// Фамилия контакта ч/з открытые свойства и созданный метод
+        /// Возвращает и задаёт фамилию контакта.
         /// </summary>
         public string Surname 
         {
@@ -42,7 +47,7 @@ namespace Programming3.Model
         }
 
         /// <summary>
-        /// метод на проверку, что имя/фамилия содержит только символы английского алфавита
+        /// Метод на проверку, что имя/фамилия содержит только символы английского алфавита.
         /// </summary>
         /// <param name="value">Проверяемая строка</param>
         /// <param name="propertyName">Имя свойства для возвращения ошибки</param>
@@ -63,17 +68,19 @@ namespace Programming3.Model
         }
 
         /// <summary>
-        /// Почта(автосвойство)
+        /// Почта.
         /// </summary>
         /// 
         public string email { get; set; }
+
+
         /// <summary>
-        /// Номер телефона(автосвойство)
+        /// Номер телефона.
         /// </summary>
         public string phone { get; set; }
 
         /// <summary>
-        /// Создание конструктора без аргументов, для возможности создания объектов без инициализации полей
+        /// Создаёт экземпляр класса <see cref="Contact"/> без инициализации полей.
         /// </summary>
         public Contact()
         {
@@ -81,7 +88,7 @@ namespace Programming3.Model
         }
 
         /// <summary>
-        /// Инициализация всех полей класса(через проверки из свойств)
+        /// Создаёт экземпляр класса <see cref="Contact"/>
         /// </summary>
         /// <param name="name">Имя контакта</param>
         /// <param name="email">Почта</param>

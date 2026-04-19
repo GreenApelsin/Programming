@@ -8,10 +8,13 @@ namespace Programming2.Model
 {
     public class Point2D
     {
+        /// <summary>
+        /// Координата x.
+        /// </summary>
         private float _x;
 
         /// <summary>
-        /// координата X(неотрицательная, только для чтения)
+        /// Возвращает и задаёт координату X(неотрицательная).
         /// </summary>
         public float X
         {
@@ -24,10 +27,13 @@ namespace Programming2.Model
             }
         }
 
+        /// <summary>
+        /// Координата y.
+        /// </summary>
         private float _y;
 
         /// <summary>
-        /// координата Y(неотрицательная, только для чтения)
+        /// Возвращает и задаёт координату Y(неотрицательная).
         /// </summary>
         public float Y
         {
@@ -41,7 +47,7 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Конструктор, задающий координаты
+        /// Создаёт экземпляр класса <see cref="Point2D"/>
         /// </summary>
         public Point2D(float x, float y)
         {

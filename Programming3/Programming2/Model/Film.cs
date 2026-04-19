@@ -9,14 +9,17 @@ namespace Programming2.Model
     internal class Film
     {
         /// <summary>
-        /// Название фильма(автосвойство)
+        /// Название фильма/
         /// </summary>
         public string name { get; set; }
 
+        /// <summary>
+        /// Продолжительность фильма.
+        /// </summary>
         private int _lasting;
 
         /// <summary>
-        /// Продолжительность(положительная) ч/з открытые свойства и созданный метод
+        /// Возвращает и задаёт продолжительность фильма.
         /// </summary>
         public int Lasting 
         {
@@ -29,10 +32,14 @@ namespace Programming2.Model
         
         }
 
+
+        /// <summary>
+        /// Год выпуска.
+        /// </summary>
         private int _year;
 
         /// <summary>
-        /// Год выпуска(от 1900 до текущего года) ч/з открытые свойства и созданный метод
+        /// Возвращает и задаёт год выпуска(от 1900 до текущего года).
         /// </summary>
         public int Year
         {
@@ -47,14 +54,17 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Жанр(автосвойство)
+        /// Жанр.
         /// </summary>
         public string genre { get; set; }
 
+        /// <summary>
+        /// Рейтинг фильма.
+        /// </summary>
         private float _rating;
 
         /// <summary>
-        /// Рейтинг(от 0 до 10) ч/з открытые свойства и созданный метод
+        /// Возвращает и задаёт рейтинг(от 0 до 10).
         /// </summary>
         public float Rating
         {
@@ -68,7 +78,7 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Создание конструктора без аргументов, для возможности создания объектов без инициализации полей.
+        /// Создаёт экземпляр класса <see cref="Film"/> без инициализации полей.
         /// </summary>
         public Film()
         {
@@ -76,7 +86,7 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Инициализация всех полей класса(через проверки из свойств)
+        /// Создаёт экземпляр класса <see cref="Film"/>
         /// </summary>
         /// <param name="name">Название фильма</param>
         /// <param name="lasting">Продолжительность</param>

@@ -10,19 +10,23 @@ namespace Programming2.Model
     internal class Flight
     {
         /// <summary>
-        /// Пункт вылета(автосвойство)
+        /// Пункт вылета.
         /// </summary>
         public string departurePoint { get; set; }
 
         /// <summary>
-        /// Пункт назначения(автосвойство)
+        /// Пункт назначения.
         /// </summary>
         public string destination { get; set; }
 
+
+        /// <summary>
+        /// Время полёта.
+        /// </summary>
         private int _flightTime;
 
         /// <summary>
-        /// время полёта(положительное) ч/з открытые свойства и созданный метод
+        /// Возвращает и задаёт время полёта(положительное).
         /// </summary>
         public int FlightTime 
         {
@@ -36,7 +40,7 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Создание конструктора без аргументов, для возможности создания объектов без инициализации полей.
+        /// Создаёт экземпляр класса <see cref="Flight"/> без инициализации полей.
         /// </summary>
         public Flight()
         {
@@ -44,7 +48,7 @@ namespace Programming2.Model
         }
 
         /// <summary>
-        /// Инициализация всех полей класса(через проверки из свойств)
+        /// Создаёт экземпляр класса <see cref="Flight"/>
         /// </summary>
         /// <param name="departurePoint">Пункт вылета</param>
         /// <param name="destination">Пункт назначения</param>

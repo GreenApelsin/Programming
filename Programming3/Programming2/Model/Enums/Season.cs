@@ -8,7 +8,7 @@ namespace Programming2.Model.Enums
 {
 
     /// <summary>
-    /// времена года
+    /// Перечисление времён года.
     /// </summary>
     public enum Season
     {

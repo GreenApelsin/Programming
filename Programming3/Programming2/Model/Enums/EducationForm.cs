@@ -7,10 +7,10 @@ using System.Threading.Tasks;
 namespace Programming2.Model.Enums
 {
 
-        /// <summary>
-        /// форма обучения
-        /// </summary>
-        public enum EducationForm
+    /// <summary>
+    /// Перечисление форм обучения.
+    /// </summary>
+    public enum EducationForm
         {
             FullTime,
             PartTime,
