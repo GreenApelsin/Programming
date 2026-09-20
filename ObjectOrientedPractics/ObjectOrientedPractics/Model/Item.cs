@@ -1,0 +1,109 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ObjectOrientedPractics.Model
+{
+    /// <summary>
+    /// Хранит данные о товарах.
+    /// </summary>
+    public class Item
+    {
+        /// <summary>
+        /// Счётчик уникальных номеров(id) товаров.
+        /// </summary>
+        private static int _idCounter = 0;
+
+        /// <summary>
+        /// Уникальный номер(id) товара.
+        /// </summary>
+        private readonly int _id;
+
+        /// <summary>
+        /// Название товара.
+        /// </summary>
+        private string _name;
+
+        /// <summary>
+        /// Описание товара.
+        /// </summary>
+        private string _info;
+
+        /// <summary>
+        /// Стоимость товара.
+        /// </summary>
+        private double _cost;
+
+        /// <summary>
+        /// Возвращает уникальный номер(id) товара.
+        /// </summary>
+        public int Id
+        {
+            get { return _id; }
+        }
+
+        /// <summary>
+        /// Возвращает и задаёт название товара.
+        /// </summary>
+        public string Name
+        { 
+            get { return _name; }
+            private set
+            {
+                ValueValidator.AssertStringOnLength(value, 200, nameof(Name));
+                _name = value;
+            }
+        }
+
+        /// <summary>
+        /// Возвращает и задаёт описание товара.
+        /// </summary>
+        public string Info
+        {
+            get { return _info; }
+            private set 
+            {
+                ValueValidator.AssertStringOnLength(value, 1000, nameof(Info));
+                _info = value;
+
+            }
+        }
+
+        /// <summary>
+        /// Возвращает и задаёт стоимость товара(от 0 до 100.000).
+        /// </summary>
+        public double Cost
+        {
+            get { return _cost; }
+            private set
+            {
+                if (value < 0 || value > 100000)
+                    throw new ArgumentException("Стоимость может быть от 0 до 100.000");
+                _cost = value;
+            }
+
+        }
+
+        /// <summary>
+        /// Создаёт экземпляр класса <see cref="Item"/>
+        /// </summary>
+        /// <param name="name">название товара</param>
+        /// <param name="info">описание товара</param>
+        /// <param name="cost">стоимость товара</param>
+        public Item(string name, string info, double cost)
+        {
+            Name = name;
+            Info = info;
+            Cost = cost;
+            _id = ++_idCounter;
+        }
+
+        public override string ToString()
+        {
+            return $"{Id} - {Name}";
+        }
+
+    }
+}
