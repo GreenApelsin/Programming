@@ -78,6 +78,10 @@ namespace ObjectOrientedPractics.Model
             _id = ++_idCounter;
         }
 
+        /// <summary>
+        /// Показывает, какую строку нужно вывести в лист боксе
+        /// </summary>
+        /// <returns>возвращает строку id-имя покупателя</returns>
         public override string ToString()
         {
             return $"{Id} - {Fullname}";
