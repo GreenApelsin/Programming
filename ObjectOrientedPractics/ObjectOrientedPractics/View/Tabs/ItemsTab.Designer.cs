@@ -130,8 +130,10 @@
             // 
             // IdTextBox
             // 
+            this.IdTextBox.BackColor = System.Drawing.SystemColors.Control;
             this.IdTextBox.Location = new System.Drawing.Point(632, 84);
             this.IdTextBox.Name = "IdTextBox";
+            this.IdTextBox.ReadOnly = true;
             this.IdTextBox.Size = new System.Drawing.Size(176, 20);
             this.IdTextBox.TabIndex = 9;
             // 

@@ -22,16 +22,16 @@ namespace ObjectOrientedPractics.View.Tabs
         /// </summary>
         List<Item> _items = new List<Item>();
 
+        /// <summary>
+        /// Текущий товар.
+        /// </summary>
+        private Item _currentItem;
+
         public ItemsTab()
         {
             InitializeComponent();
             ClearFields();
         }
-
-        /// <summary>
-        /// Текущий товар.
-        /// </summary>
-        private Item _currentItem;
 
         /// <summary>
         /// Очищает поля ввода и сброс цветов.
@@ -76,7 +76,7 @@ namespace ObjectOrientedPractics.View.Tabs
         /// Валидация ввода для кнопки "Добавить".
         /// </summary>
         /// <param name="item">Новый товар.</param>
-        /// <returns>Возвращает true, если создать товар удалось. Иначе - false</returns>
+        /// <returns>Возвращает true, если создать товар удалось. Иначе - false.</returns>
         private bool TryGetItemFromFields(out Item item)
         {
             item = null;

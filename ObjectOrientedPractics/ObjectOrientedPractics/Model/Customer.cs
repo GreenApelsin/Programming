@@ -77,5 +77,10 @@ namespace ObjectOrientedPractics.Model
             Address = address;    
             _id = ++_idCounter;
         }
+
+        public override string ToString()
+        {
+            return $"{Id} - {Fullname}";
+        }
     }
 }

@@ -21,7 +21,7 @@ namespace ObjectOrientedPractics.Model
         /// <exception cref="ArgumentOutOfRangeException">Выбрасывается, если значение превышает максимальное</exception>
         public static void AssertStringOnLength(string value, int maxLength, string propertyName)
         {
-            if (string.IsNullOrEmpty(value)) { throw new ArgumentNullException("Строка не может быть пустой"); }
+            if (string.IsNullOrEmpty(value)) { throw new ArgumentNullException($"{propertyName} не может быть пустой"); }
 
             if (value.Length > maxLength)
             {

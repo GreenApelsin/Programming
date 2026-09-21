@@ -80,7 +80,7 @@ namespace ObjectOrientedPractics.Model
             private set
             {
                 if (value < 0 || value > 100000)
-                    throw new ArgumentException("Стоимость может быть от 0 до 100.000");
+                    throw new ArgumentException($"{nameof(Cost)} может быть от 0 до 100.000");
                 _cost = value;
             }
 
