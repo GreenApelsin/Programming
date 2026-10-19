@@ -32,13 +32,12 @@
             this.SelectedCustomerLabel = new System.Windows.Forms.Label();
             this.IdLabel = new System.Windows.Forms.Label();
             this.FullNameLabel = new System.Windows.Forms.Label();
-            this.AddressLabel = new System.Windows.Forms.Label();
             this.CustomersListBox = new System.Windows.Forms.ListBox();
             this.AddButton = new System.Windows.Forms.Button();
             this.RemoveButton = new System.Windows.Forms.Button();
             this.IdTextBox = new System.Windows.Forms.TextBox();
             this.FullNameTextBox = new System.Windows.Forms.TextBox();
-            this.AddressTextBox = new System.Windows.Forms.TextBox();
+            this.addressControl = new ObjectOrientedPractics.View.Controls.AddressControl();
             this.SuspendLayout();
             // 
             // CustomersLabel
@@ -78,15 +77,6 @@
             this.FullNameLabel.Size = new System.Drawing.Size(57, 13);
             this.FullNameLabel.TabIndex = 3;
             this.FullNameLabel.Text = "Full Name:";
-            // 
-            // AddressLabel
-            // 
-            this.AddressLabel.AutoSize = true;
-            this.AddressLabel.Location = new System.Drawing.Point(485, 183);
-            this.AddressLabel.Name = "AddressLabel";
-            this.AddressLabel.Size = new System.Drawing.Size(48, 13);
-            this.AddressLabel.TabIndex = 4;
-            this.AddressLabel.Text = "Address:";
             // 
             // CustomersListBox
             // 
@@ -132,32 +122,31 @@
             this.FullNameTextBox.Size = new System.Drawing.Size(383, 20);
             this.FullNameTextBox.TabIndex = 9;
             // 
-            // AddressTextBox
+            // addressControl
             // 
-            this.AddressTextBox.Location = new System.Drawing.Point(570, 176);
-            this.AddressTextBox.Multiline = true;
-            this.AddressTextBox.Name = "AddressTextBox";
-            this.AddressTextBox.Size = new System.Drawing.Size(383, 98);
-            this.AddressTextBox.TabIndex = 10;
+            this.addressControl.Address = null;
+            this.addressControl.Location = new System.Drawing.Point(441, 182);
+            this.addressControl.Name = "addressControl";
+            this.addressControl.Size = new System.Drawing.Size(689, 378);
+            this.addressControl.TabIndex = 11;
             // 
             // CustomersTab
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.AddressTextBox);
+            this.Controls.Add(this.addressControl);
             this.Controls.Add(this.FullNameTextBox);
             this.Controls.Add(this.IdTextBox);
             this.Controls.Add(this.RemoveButton);
             this.Controls.Add(this.AddButton);
             this.Controls.Add(this.CustomersListBox);
-            this.Controls.Add(this.AddressLabel);
             this.Controls.Add(this.FullNameLabel);
             this.Controls.Add(this.IdLabel);
             this.Controls.Add(this.SelectedCustomerLabel);
             this.Controls.Add(this.CustomersLabel);
             this.Name = "CustomersTab";
-            this.Size = new System.Drawing.Size(980, 533);
+            this.Size = new System.Drawing.Size(1315, 655);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -169,12 +158,11 @@
         private System.Windows.Forms.Label SelectedCustomerLabel;
         private System.Windows.Forms.Label IdLabel;
         private System.Windows.Forms.Label FullNameLabel;
-        private System.Windows.Forms.Label AddressLabel;
         private System.Windows.Forms.ListBox CustomersListBox;
         private System.Windows.Forms.Button AddButton;
         private System.Windows.Forms.Button RemoveButton;
         private System.Windows.Forms.TextBox IdTextBox;
         private System.Windows.Forms.TextBox FullNameTextBox;
-        private System.Windows.Forms.TextBox AddressTextBox;
+        private Controls.AddressControl addressControl;
     }
 }

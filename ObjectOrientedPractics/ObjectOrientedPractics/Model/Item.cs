@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using ObjectOrientedPractics.Services;
 
 namespace ObjectOrientedPractics.Model
 {
@@ -45,7 +46,7 @@ namespace ObjectOrientedPractics.Model
         }
 
         /// <summary>
-        /// Возвращает и задаёт название товара.
+        /// Возвращает название товара.
         /// </summary>
         public string Name
         { 
@@ -58,7 +59,7 @@ namespace ObjectOrientedPractics.Model
         }
 
         /// <summary>
-        /// Возвращает и задаёт описание товара.
+        /// Возвращает описание товара.
         /// </summary>
         public string Info
         {
@@ -72,7 +73,7 @@ namespace ObjectOrientedPractics.Model
         }
 
         /// <summary>
-        /// Возвращает и задаёт стоимость товара(от 0 до 100.000).
+        /// Возвращает стоимость товара. Внутреннее значение ограничено диапазоном от 0 до 100 000.
         /// </summary>
         public double Cost
         {
@@ -83,8 +84,12 @@ namespace ObjectOrientedPractics.Model
                     throw new ArgumentException($"{nameof(Cost)} может быть от 0 до 100.000");
                 _cost = value;
             }
-
         }
+
+        /// <summary>
+        /// Возвращает и задаёт категорию товара.
+        /// </summary>
+        public Category Category { get; set; }
 
         /// <summary>
         /// Создаёт экземпляр класса <see cref="Item"/>
@@ -92,11 +97,13 @@ namespace ObjectOrientedPractics.Model
         /// <param name="name">название товара</param>
         /// <param name="info">описание товара</param>
         /// <param name="cost">стоимость товара</param>
-        public Item(string name, string info, double cost)
+        /// <param name="category">категория товара</param>
+        public Item(string name, string info, double cost, Category category)
         {
             Name = name;
             Info = info;
             Cost = cost;
+            Category = category;
             _id = ++_idCounter;
         }
 

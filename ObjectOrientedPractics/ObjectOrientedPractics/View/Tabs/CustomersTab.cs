@@ -1,12 +1,7 @@
 ﻿using ObjectOrientedPractics.Model;
+using ObjectOrientedPractics.View.Controls;
 using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace ObjectOrientedPractics.View.Tabs
@@ -16,18 +11,19 @@ namespace ObjectOrientedPractics.View.Tabs
     /// </summary>
     public partial class CustomersTab : UserControl
     {
-
         /// <summary>
         /// Список, в котором хранятся все объекты Customers.
         /// </summary>
-        List<Customer> _customers = new List<Customer>();
-
+        private List<Customer> _customers = new List<Customer>();
 
         /// <summary>
         /// Текущий покупатель.
         /// </summary>
         private Customer _currentCustomer;
 
+        /// <summary>
+        /// Создает экземпляр класса <see cref="CustomersTab"/>.
+        /// </summary>
         public CustomersTab()
         {
             InitializeComponent();
@@ -42,7 +38,7 @@ namespace ObjectOrientedPractics.View.Tabs
             _currentCustomer = null;
             IdTextBox.Text = "";
             FullNameTextBox.Text = "";
-            AddressTextBox.Text = "";
+            addressControl.Address = new Address(); // Сбрасываем адрес на пустой
             ResetFieldColors();
         }
 
@@ -56,7 +52,9 @@ namespace ObjectOrientedPractics.View.Tabs
             _currentCustomer = customer;
             IdTextBox.Text = customer.Id.ToString();
             FullNameTextBox.Text = customer.Fullname;
-            AddressTextBox.Text = customer.Address;
+
+            addressControl.Address = customer.Address;
+
             ResetFieldColors();
         }
 
@@ -67,7 +65,6 @@ namespace ObjectOrientedPractics.View.Tabs
         {
             FullNameTextBox.BackColor = AppColors.ValidOk;
             IdTextBox.BackColor = AppColors.ValidOk;
-            AddressTextBox.BackColor = AppColors.ValidOk;
         }
 
         /// <summary>
@@ -81,7 +78,14 @@ namespace ObjectOrientedPractics.View.Tabs
             ResetFieldColors();
 
             string fullname = FullNameTextBox.Text.Trim();
-            string address = AddressTextBox.Text.Trim();
+
+            // Берем адрес. Если внутри AddressControl есть ошибки, он вернет null.
+            Address address = addressControl.Address;
+            if (address == null)
+            {
+                // AddressControl уже покрасил поля в красный, просто выходим.
+                return false;
+            }
 
             try
             {
@@ -90,11 +94,8 @@ namespace ObjectOrientedPractics.View.Tabs
             }
             catch (ArgumentException ex)
             {
-                // Подсвечиваем проблемные поля по сообщению.
                 if (ex.Message.Contains(nameof(Customer.Fullname)))
                     FullNameTextBox.BackColor = AppColors.ValidError;
-                if (ex.Message.Contains(nameof(Customer.Address)))
-                    AddressTextBox.BackColor = AppColors.ValidError;
 
                 return false;
             }
@@ -140,6 +141,5 @@ namespace ObjectOrientedPractics.View.Tabs
                 ClearFields();
             }
         }
-
     }
 }

@@ -41,13 +41,15 @@
             this.CostTextBox = new System.Windows.Forms.TextBox();
             this.NameTextBox = new System.Windows.Forms.TextBox();
             this.DescriptionTextBox = new System.Windows.Forms.TextBox();
+            this.CategoryComboBox = new System.Windows.Forms.ComboBox();
+            this.CategoryLabel = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // ItemsLabel
             // 
             this.ItemsLabel.AutoSize = true;
             this.ItemsLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.ItemsLabel.Location = new System.Drawing.Point(43, 27);
+            this.ItemsLabel.Location = new System.Drawing.Point(45, 5);
             this.ItemsLabel.Name = "ItemsLabel";
             this.ItemsLabel.Size = new System.Drawing.Size(44, 16);
             this.ItemsLabel.TabIndex = 0;
@@ -56,7 +58,7 @@
             // ItemsListBox
             // 
             this.ItemsListBox.FormattingEnabled = true;
-            this.ItemsListBox.Location = new System.Drawing.Point(46, 65);
+            this.ItemsListBox.Location = new System.Drawing.Point(48, 48);
             this.ItemsListBox.Name = "ItemsListBox";
             this.ItemsListBox.Size = new System.Drawing.Size(403, 368);
             this.ItemsListBox.TabIndex = 1;
@@ -64,7 +66,7 @@
             // 
             // AddButton
             // 
-            this.AddButton.Location = new System.Drawing.Point(46, 458);
+            this.AddButton.Location = new System.Drawing.Point(48, 436);
             this.AddButton.Name = "AddButton";
             this.AddButton.Size = new System.Drawing.Size(117, 39);
             this.AddButton.TabIndex = 2;
@@ -74,7 +76,7 @@
             // 
             // RemoveButton
             // 
-            this.RemoveButton.Location = new System.Drawing.Point(191, 458);
+            this.RemoveButton.Location = new System.Drawing.Point(193, 436);
             this.RemoveButton.Name = "RemoveButton";
             this.RemoveButton.Size = new System.Drawing.Size(117, 39);
             this.RemoveButton.TabIndex = 3;
@@ -113,7 +115,7 @@
             // NameLabel
             // 
             this.NameLabel.AutoSize = true;
-            this.NameLabel.Location = new System.Drawing.Point(568, 192);
+            this.NameLabel.Location = new System.Drawing.Point(568, 242);
             this.NameLabel.Name = "NameLabel";
             this.NameLabel.Size = new System.Drawing.Size(38, 13);
             this.NameLabel.TabIndex = 7;
@@ -122,7 +124,7 @@
             // DescriptionLabel
             // 
             this.DescriptionLabel.AutoSize = true;
-            this.DescriptionLabel.Location = new System.Drawing.Point(568, 361);
+            this.DescriptionLabel.Location = new System.Drawing.Point(568, 411);
             this.DescriptionLabel.Name = "DescriptionLabel";
             this.DescriptionLabel.Size = new System.Drawing.Size(63, 13);
             this.DescriptionLabel.TabIndex = 8;
@@ -146,7 +148,7 @@
             // 
             // NameTextBox
             // 
-            this.NameTextBox.Location = new System.Drawing.Point(571, 218);
+            this.NameTextBox.Location = new System.Drawing.Point(571, 268);
             this.NameTextBox.Multiline = true;
             this.NameTextBox.Name = "NameTextBox";
             this.NameTextBox.Size = new System.Drawing.Size(368, 116);
@@ -154,18 +156,42 @@
             // 
             // DescriptionTextBox
             // 
-            this.DescriptionTextBox.Location = new System.Drawing.Point(571, 395);
+            this.DescriptionTextBox.Location = new System.Drawing.Point(571, 445);
             this.DescriptionTextBox.Multiline = true;
             this.DescriptionTextBox.Name = "DescriptionTextBox";
             this.DescriptionTextBox.Size = new System.Drawing.Size(368, 116);
             this.DescriptionTextBox.TabIndex = 12;
+            // 
+            // CategoryComboBox
+            // 
+            this.CategoryComboBox.FormattingEnabled = true;
+            this.CategoryComboBox.Location = new System.Drawing.Point(632, 187);
+            this.CategoryComboBox.Name = "CategoryComboBox";
+            this.CategoryComboBox.Size = new System.Drawing.Size(176, 21);
+            this.CategoryComboBox.TabIndex = 14;
+            this.CategoryComboBox.SelectedIndexChanged += new System.EventHandler(this.CategoryComboBox_SelectedIndexChanged);
+            // 
+            // CategoryLabel
+            // 
+            this.CategoryLabel.AutoSize = true;
+            this.CategoryLabel.Location = new System.Drawing.Point(568, 195);
+            this.CategoryLabel.Name = "CategoryLabel";
+            this.CategoryLabel.Size = new System.Drawing.Size(52, 13);
+            this.CategoryLabel.TabIndex = 15;
+            this.CategoryLabel.Text = "Category:";
             // 
             // ItemsTab
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.Window;
+            this.Controls.Add(this.CategoryLabel);
+            this.Controls.Add(this.CategoryComboBox);
+            this.Controls.Add(this.ItemsListBox);
+            this.Controls.Add(this.ItemsLabel);
+            this.Controls.Add(this.AddButton);
             this.Controls.Add(this.DescriptionTextBox);
+            this.Controls.Add(this.RemoveButton);
             this.Controls.Add(this.NameTextBox);
             this.Controls.Add(this.CostTextBox);
             this.Controls.Add(this.IdTextBox);
@@ -174,10 +200,6 @@
             this.Controls.Add(this.CostLabel);
             this.Controls.Add(this.IdLabel);
             this.Controls.Add(this.SelectedItemLabel);
-            this.Controls.Add(this.RemoveButton);
-            this.Controls.Add(this.AddButton);
-            this.Controls.Add(this.ItemsListBox);
-            this.Controls.Add(this.ItemsLabel);
             this.Name = "ItemsTab";
             this.Size = new System.Drawing.Size(995, 661);
             this.ResumeLayout(false);
@@ -200,5 +222,7 @@
         private System.Windows.Forms.TextBox CostTextBox;
         private System.Windows.Forms.TextBox NameTextBox;
         private System.Windows.Forms.TextBox DescriptionTextBox;
+        private System.Windows.Forms.ComboBox CategoryComboBox;
+        private System.Windows.Forms.Label CategoryLabel;
     }
 }

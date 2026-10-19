@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace ObjectOrientedPractics.Model
+namespace ObjectOrientedPractics.Services
 {
     /// <summary>
     /// Проверяет значения на допустимые.
@@ -17,11 +17,11 @@ namespace ObjectOrientedPractics.Model
         /// <param name="value">принимаемое значение</param>
         /// <param name="maxLength">максимально допустимое значение</param>
         /// <param name="propertyName">имя свойства, для которого выполняется проверка</param>
-        /// <exception cref="ArgumentNullException">Выбрасывается, если значение отсутствует</exception>
+        /// <exception cref="ArgumentException">Выбрасывается, если значение отсутствует</exception>
         /// <exception cref="ArgumentOutOfRangeException">Выбрасывается, если значение превышает максимальное</exception>
         public static void AssertStringOnLength(string value, int maxLength, string propertyName)
         {
-            if (string.IsNullOrEmpty(value)) { throw new ArgumentNullException($"{propertyName} не может быть пустой"); }
+            if (string.IsNullOrEmpty(value)) { throw new ArgumentException($"{propertyName} не может быть пустой"); }
 
             if (value.Length > maxLength)
             {

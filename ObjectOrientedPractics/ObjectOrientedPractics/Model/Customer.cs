@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using ObjectOrientedPractics.Services;
 
 namespace ObjectOrientedPractics.Model
 {
@@ -12,12 +13,12 @@ namespace ObjectOrientedPractics.Model
     public class Customer
     {
         /// <summary>
-        /// Счётчик уникальных номеров(id) товаров.
+        /// Счётчик уникальных номеров(id) покупателей.
         /// </summary>
         private static int _idCounter = 0;
 
         /// <summary>
-        /// Уникальный номер(id) товара.
+        /// Уникальный номер(id) покупателя.
         /// </summary>
         private readonly int _id;
 
@@ -27,12 +28,7 @@ namespace ObjectOrientedPractics.Model
         private string _fullname;
 
         /// <summary>
-        /// Адрес доставки для покупателя.
-        /// </summary>
-        private string _address;
-
-        /// <summary>
-        /// Возвращает уникальный номер(id) товара.
+        /// Возвращает уникальный номер(id) покупателя.
         /// </summary>
         public int Id
         {
@@ -40,7 +36,7 @@ namespace ObjectOrientedPractics.Model
         }
 
         /// <summary>
-        /// Возвращает и задаёт полное имя покупателя.
+        /// Возвращает полное имя покупателя.
         /// </summary>
         public string Fullname
         {
@@ -53,35 +49,35 @@ namespace ObjectOrientedPractics.Model
         }
 
         /// <summary>
+        /// Адрес доставки для покупателя.
+        /// </summary>
+        private Address _address;
+
+        /// <summary>
         /// Возвращает и задаёт адрес доставки для покупателя.
         /// </summary>
-        public string Address
+        public Address Address
         {
             get { return _address; }
-            private set
-            {
-                ValueValidator.AssertStringOnLength(value, 500, nameof(Address));
-                _address = value;
-
-            }
+            set { _address = value ?? throw new ArgumentNullException(nameof(Address)); }
         }
 
         /// <summary>
-        /// Создаёт экземпляр класса <see cref="Customer"/>
+        /// Создаёт экземпляр класса <see cref="Customer"/>.
         /// </summary>
-        /// <param name="fullname">полное имя покупателя</param>
-        /// <param name="address">адрес доставки</param>
-        public Customer(string fullname, string address)
+        /// <param name="fullname">Полное имя покупателя.</param>
+        /// <param name="address">Адрес доставки.</param>
+        public Customer(string fullname, Address address)
         {
             Fullname = fullname;
-            Address = address;    
+            Address = address;
             _id = ++_idCounter;
         }
 
         /// <summary>
-        /// Показывает, какую строку нужно вывести в лист боксе
+        /// Показывает, какую строку нужно вывести в лист боксе.
         /// </summary>
-        /// <returns>возвращает строку id-имя покупателя</returns>
+        /// <returns>Возвращает строку id-имя покупателя.</returns>
         public override string ToString()
         {
             return $"{Id} - {Fullname}";

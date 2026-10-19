@@ -30,6 +30,7 @@ namespace ObjectOrientedPractics.View.Tabs
         public ItemsTab()
         {
             InitializeComponent();
+            CategoryComboBox.DataSource = Enum.GetValues(typeof(Category));
             ClearFields();
         }
 
@@ -43,6 +44,7 @@ namespace ObjectOrientedPractics.View.Tabs
             CostTextBox.Text = "";
             NameTextBox.Text = "";
             DescriptionTextBox.Text = "";
+            CategoryComboBox.SelectedIndex = -1;
             ResetFieldColors();
         }
 
@@ -58,6 +60,7 @@ namespace ObjectOrientedPractics.View.Tabs
             CostTextBox.Text = item.Cost.ToString();
             NameTextBox.Text = item.Name;
             DescriptionTextBox.Text = item.Info;
+            CategoryComboBox.SelectedItem = item.Category;
             ResetFieldColors();
         }
 
@@ -70,6 +73,7 @@ namespace ObjectOrientedPractics.View.Tabs
             IdTextBox.BackColor = AppColors.ValidOk;
             CostTextBox.BackColor = AppColors.ValidOk;
             DescriptionTextBox.BackColor = AppColors.ValidOk;
+            CategoryComboBox.BackColor = AppColors.ValidOk;
         }
 
         /// <summary>
@@ -85,6 +89,12 @@ namespace ObjectOrientedPractics.View.Tabs
             string name = NameTextBox.Text.Trim();
             string info = DescriptionTextBox.Text.Trim();
 
+            if (!(CategoryComboBox.SelectedItem is Category category))
+            {
+                CategoryComboBox.BackColor = AppColors.ValidError;
+                return false;
+            }
+
             if (!double.TryParse(CostTextBox.Text, out double cost))
             {
                 Console.WriteLine("Введите корректное число");
@@ -93,7 +103,7 @@ namespace ObjectOrientedPractics.View.Tabs
             }
             try
             {
-                item = new Item(name, info, cost);
+                item = new Item(name, info, cost, category);
                 return true;
             }
             catch (ArgumentException ex)
@@ -148,6 +158,18 @@ namespace ObjectOrientedPractics.View.Tabs
             else
             {
                 ClearFields();
+            }
+        }
+
+        /// <summary>
+        /// Меняет значение категории у выбранного товара.
+        /// </summary>
+        private void CategoryComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (_currentItem == null) return;
+            if (CategoryComboBox.SelectedItem is Category category)
+            {
+                _currentItem.Category = category;
             }
         }
     }
