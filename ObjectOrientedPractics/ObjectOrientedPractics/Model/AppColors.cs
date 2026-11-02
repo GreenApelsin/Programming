@@ -8,11 +8,18 @@ using System.Threading.Tasks;
 namespace ObjectOrientedPractics.Model
 {
     /// <summary>
-    /// Статистический класс для цветов.
+    /// Статический класс для цветов.
     /// </summary>
     public static class AppColors
     {
+        /// <summary>
+        /// Белый цвет, если валидация успешна.
+        /// </summary>
         public static readonly Color ValidOk = Color.White;
+
+        /// <summary>
+        /// Розовый цвет, если валидация не выполнена.
+        /// </summary>
         public static readonly Color ValidError = Color.LightPink;
     }
 }

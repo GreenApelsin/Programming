@@ -29,30 +29,30 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
-            this.tabControl1 = new System.Windows.Forms.TabControl();
+            this.CustomersTab = new System.Windows.Forms.TabControl();
             this.tabPage1 = new System.Windows.Forms.TabPage();
-            this.itemsTab1 = new ObjectOrientedPractics.View.Tabs.ItemsTab();
+            this.ItemsTabControl = new ObjectOrientedPractics.View.Tabs.ItemsTab();
             this.tabPage2 = new System.Windows.Forms.TabPage();
-            this.customersTab1 = new ObjectOrientedPractics.View.Tabs.CustomersTab();
-            this.tabControl1.SuspendLayout();
+            this.CustomersTabControl = new ObjectOrientedPractics.View.Tabs.CustomersTab();
+            this.CustomersTab.SuspendLayout();
             this.tabPage1.SuspendLayout();
             this.tabPage2.SuspendLayout();
             this.SuspendLayout();
             // 
-            // tabControl1
+            // CustomersTab
             // 
-            this.tabControl1.Controls.Add(this.tabPage1);
-            this.tabControl1.Controls.Add(this.tabPage2);
-            this.tabControl1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tabControl1.Location = new System.Drawing.Point(0, 0);
-            this.tabControl1.Name = "tabControl1";
-            this.tabControl1.SelectedIndex = 0;
-            this.tabControl1.Size = new System.Drawing.Size(1028, 657);
-            this.tabControl1.TabIndex = 0;
+            this.CustomersTab.Controls.Add(this.tabPage1);
+            this.CustomersTab.Controls.Add(this.tabPage2);
+            this.CustomersTab.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.CustomersTab.Location = new System.Drawing.Point(0, 0);
+            this.CustomersTab.Name = "CustomersTab";
+            this.CustomersTab.SelectedIndex = 0;
+            this.CustomersTab.Size = new System.Drawing.Size(1028, 657);
+            this.CustomersTab.TabIndex = 0;
             // 
             // tabPage1
             // 
-            this.tabPage1.Controls.Add(this.itemsTab1);
+            this.tabPage1.Controls.Add(this.ItemsTabControl);
             this.tabPage1.Location = new System.Drawing.Point(4, 22);
             this.tabPage1.Name = "tabPage1";
             this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
@@ -61,18 +61,19 @@
             this.tabPage1.Text = "Items";
             this.tabPage1.UseVisualStyleBackColor = true;
             // 
-            // itemsTab1
+            // ItemsTabControl
             // 
-            this.itemsTab1.BackColor = System.Drawing.SystemColors.Window;
-            this.itemsTab1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.itemsTab1.Location = new System.Drawing.Point(3, 3);
-            this.itemsTab1.Name = "itemsTab1";
-            this.itemsTab1.Size = new System.Drawing.Size(1014, 625);
-            this.itemsTab1.TabIndex = 0;
+            this.ItemsTabControl.BackColor = System.Drawing.SystemColors.Window;
+            this.ItemsTabControl.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ItemsTabControl.Location = new System.Drawing.Point(3, 3);
+            this.ItemsTabControl.MinimumSize = new System.Drawing.Size(800, 500);
+            this.ItemsTabControl.Name = "ItemsTabControl";
+            this.ItemsTabControl.Size = new System.Drawing.Size(1014, 625);
+            this.ItemsTabControl.TabIndex = 0;
             // 
             // tabPage2
             // 
-            this.tabPage2.Controls.Add(this.customersTab1);
+            this.tabPage2.Controls.Add(this.CustomersTabControl);
             this.tabPage2.Location = new System.Drawing.Point(4, 22);
             this.tabPage2.Name = "tabPage2";
             this.tabPage2.Size = new System.Drawing.Size(1020, 631);
@@ -80,25 +81,25 @@
             this.tabPage2.Text = "Customers";
             this.tabPage2.UseVisualStyleBackColor = true;
             // 
-            // customersTab1
+            // CustomersTabControl
             // 
-            this.customersTab1.BackColor = System.Drawing.SystemColors.Window;
-            this.customersTab1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.customersTab1.Location = new System.Drawing.Point(0, 0);
-            this.customersTab1.Name = "customersTab1";
-            this.customersTab1.Size = new System.Drawing.Size(1020, 631);
-            this.customersTab1.TabIndex = 0;
+            this.CustomersTabControl.BackColor = System.Drawing.SystemColors.Window;
+            this.CustomersTabControl.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.CustomersTabControl.Location = new System.Drawing.Point(0, 0);
+            this.CustomersTabControl.Name = "CustomersTabControl";
+            this.CustomersTabControl.Size = new System.Drawing.Size(1020, 631);
+            this.CustomersTabControl.TabIndex = 0;
             // 
             // MainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1028, 657);
-            this.Controls.Add(this.tabControl1);
+            this.Controls.Add(this.CustomersTab);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "MainForm";
             this.Text = "Object Oriented Practics";
-            this.tabControl1.ResumeLayout(false);
+            this.CustomersTab.ResumeLayout(false);
             this.tabPage1.ResumeLayout(false);
             this.tabPage2.ResumeLayout(false);
             this.ResumeLayout(false);
@@ -107,11 +108,11 @@
 
         #endregion
 
-        private System.Windows.Forms.TabControl tabControl1;
+        private System.Windows.Forms.TabControl CustomersTab;
         private System.Windows.Forms.TabPage tabPage1;
-        private View.Tabs.ItemsTab itemsTab1;
+        private View.Tabs.ItemsTab ItemsTabControl;
         private System.Windows.Forms.TabPage tabPage2;
-        private View.Tabs.CustomersTab customersTab1;
+        private View.Tabs.CustomersTab CustomersTabControl;
     }
 }
 

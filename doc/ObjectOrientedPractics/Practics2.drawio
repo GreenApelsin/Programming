@@ -1,0 +1,96 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="xl0aHqJ3Y045ZCs4r88a">
+    <mxGraphModel dx="1866" dy="891" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="store" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;" value="&lt;div style=&quot;text-align:center;font-weight:bold;font-size:13px;padding:4px 0;border-bottom:1px solid #000;&quot;&gt;Store&lt;/div&gt;&lt;div style=&quot;text-align:left;font-family:Consolas,monospace;font-size:11px;padding:4px 0;border-bottom:1px solid #000;&quot;&gt;- _items : List&amp;lt;Item&amp;gt;&lt;br&gt;- _customers : List&amp;lt;Customer&amp;gt;&lt;/div&gt;&lt;div style=&quot;text-align:left;font-family:Consolas,monospace;font-size:11px;padding:4px 0;&quot;&gt;+ Items : List&amp;lt;Item&amp;gt; {get, set}&lt;br&gt;+ Customers : List&amp;lt;Customer&amp;gt; {get, set}&lt;br&gt;+ Store()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="320" x="440" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="item" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;" value="&lt;div style=&quot;text-align:center;font-weight:bold;font-size:13px;padding:4px 0;border-bottom:1px solid #000;&quot;&gt;Item&lt;/div&gt;&lt;div style=&quot;text-align:left;font-family:Consolas,monospace;font-size:11px;padding:4px 0;border-bottom:1px solid #000;&quot;&gt;- &lt;u&gt;_idCounter&lt;/u&gt; : int {static}&lt;br&gt;- _id : int {readOnly}&lt;br&gt;- _name : string&lt;br&gt;- _info : string&lt;br&gt;- _cost : double&lt;br&gt;- _category : Category&lt;/div&gt;&lt;div style=&quot;text-align:left;font-family:Consolas,monospace;font-size:11px;padding:4px 0;&quot;&gt;+ Id : int {get}&lt;br&gt;+ Name : string {get, private set}&lt;br&gt;+ Info : string {get, private set}&lt;br&gt;+ Cost : double {get, private set}&lt;br&gt;+ Category : Category {get, set}&lt;br&gt;+ Item(name : string, info : string, cost : double, category : Category)&lt;br&gt;+ ToString() : string&lt;/div&gt;" vertex="1">
+          <mxGeometry height="300" width="330" x="60" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="customer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;" value="&lt;div style=&quot;text-align:center;font-weight:bold;font-size:13px;padding:4px 0;border-bottom:1px solid #000;&quot;&gt;Customer&lt;/div&gt;&lt;div style=&quot;text-align:left;font-family:Consolas,monospace;font-size:11px;padding:4px 0;border-bottom:1px solid #000;&quot;&gt;- &lt;u&gt;_idCounter&lt;/u&gt; : int {static}&lt;br&gt;- _id : int {readOnly}&lt;br&gt;- _fullname : string&lt;br&gt;- _address : Address&lt;/div&gt;&lt;div style=&quot;text-align:left;font-family:Consolas,monospace;font-size:11px;padding:4px 0;&quot;&gt;+ Id : int {get}&lt;br&gt;+ Fullname : string {get, private set}&lt;br&gt;+ Address : Address {get, set}&lt;br&gt;+ Customer(fullname : string, address : Address)&lt;br&gt;+ ToString() : string&lt;/div&gt;" vertex="1">
+          <mxGeometry height="270" width="330" x="800" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="category" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;" value="&lt;div style=&quot;text-align:center;font-size:11px;padding:2px 0;&quot;&gt;&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;/div&gt;&lt;div style=&quot;text-align:center;font-weight:bold;font-size:13px;padding:4px 0;border-bottom:1px solid #000;&quot;&gt;Category&lt;/div&gt;&lt;div style=&quot;text-align:left;font-family:Consolas,monospace;font-size:11px;padding:4px 0;&quot;&gt;Electronics&lt;br&gt;Groceries&lt;br&gt;HouseholdChemicals&lt;br&gt;Clothing&lt;br&gt;Shoes&lt;br&gt;Books&lt;br&gt;Toys&lt;br&gt;Cosmetics&lt;br&gt;SportsGoods&lt;br&gt;Furniture&lt;/div&gt;" vertex="1">
+          <mxGeometry height="220" width="230" x="110" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="address" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;" value="&lt;div style=&quot;text-align:center;font-weight:bold;font-size:13px;padding:4px 0;border-bottom:1px solid #000;&quot;&gt;Address&lt;/div&gt;&lt;div style=&quot;text-align:left;font-family:Consolas,monospace;font-size:11px;padding:4px 0;border-bottom:1px solid #000;&quot;&gt;- _index : int&lt;br&gt;- _country : string&lt;br&gt;- _city : string&lt;br&gt;- _street : string&lt;br&gt;- _building : string&lt;br&gt;- _apartment : string&lt;/div&gt;&lt;div style=&quot;text-align:left;font-family:Consolas,monospace;font-size:11px;padding:4px 0;&quot;&gt;+ Index : int {get, set}&lt;br&gt;+ Country : string {get, set}&lt;br&gt;+ City : string {get, set}&lt;br&gt;+ Street : string {get, set}&lt;br&gt;+ Building : string {get, set}&lt;br&gt;+ Apartment : string {get, set}&lt;br&gt;+ Address()&lt;br&gt;+ Address(index, country, city, street, building, apartment)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="260" width="330" x="800" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="valuevalidator" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=4;fillColor=#ffffff;strokeColor=#000000;" value="&lt;div style=&quot;text-align:center;font-size:11px;padding:2px 0;&quot;&gt;&amp;lt;&amp;lt;static&amp;gt;&amp;gt;&lt;/div&gt;&lt;div style=&quot;text-align:center;font-weight:bold;font-size:13px;padding:4px 0;border-bottom:1px solid #000;text-decoration:underline;&quot;&gt;ValueValidator&lt;/div&gt;&lt;div style=&quot;text-align:left;font-family:Consolas,monospace;font-size:11px;padding:8px 0;&quot;&gt;&lt;u&gt;+ AssertStringOnLength(value : string, maxLength : int, propertyName : string) : void&lt;/u&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="300" x="450" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-store-item" edge="1" parent="1" source="store" style="endArrow=open;endFill=0;startArrow=diamondThin;startFill=1;startSize=15;html=1;strokeColor=#000000;" target="item" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="text-store-item-1" connectable="0" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=12;fontStyle=1" value="1" vertex="1">
+          <mxGeometry height="30" width="30" x="450" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="text-store-item-star" connectable="0" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;fontStyle=1" value="*" vertex="1">
+          <mxGeometry height="30" width="30" x="380" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-store-customer" edge="1" parent="1" source="store" style="endArrow=open;endFill=0;startArrow=diamondThin;startFill=1;startSize=15;html=1;strokeColor=#000000;" target="customer" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="text-store-customer-1" connectable="0" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=12;fontStyle=1" value="1" vertex="1">
+          <mxGeometry height="30" width="30" x="700" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="text-store-customer-star" connectable="0" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;fontStyle=1" value="*" vertex="1">
+          <mxGeometry height="30" width="30" x="790" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-item-category" edge="1" parent="1" source="item" style="endArrow=open;endFill=0;startArrow=diamondThin;startFill=1;startSize=15;html=1;strokeColor=#000000;" target="category" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="text-item-category-1" connectable="0" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=12;fontStyle=1" value="1" vertex="1">
+          <mxGeometry height="30" width="30" x="190" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="text-item-category-1b" connectable="0" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=12;fontStyle=1" value="1" vertex="1">
+          <mxGeometry height="30" width="30" x="190" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-customer-address" edge="1" parent="1" source="customer" style="endArrow=open;endFill=0;startArrow=diamondThin;startFill=1;startSize=15;html=1;strokeColor=#000000;" target="address" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="text-customer-address-1" connectable="0" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=12;fontStyle=1" value="1" vertex="1">
+          <mxGeometry height="30" width="30" x="960" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="text-customer-address-1b" connectable="0" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=12;fontStyle=1" value="1" vertex="1">
+          <mxGeometry height="30" width="30" x="930" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-item-validator" edge="1" parent="1" source="item" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#000000;fontSize=10;labelBackgroundColor=#ffffff;" target="valuevalidator" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="0.6842" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="390" y="460" />
+              <mxPoint x="390" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-customer-validator" edge="1" parent="1" source="customer" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#000000;fontSize=10;labelBackgroundColor=#ffffff;" target="valuevalidator" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" x="0.3684" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="800" y="450" />
+              <mxPoint x="800" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-address-validator" edge="1" parent="1" source="address" style="endArrow=open;endFill=0;dashed=1;html=1;strokeColor=#000000;fontSize=10;labelBackgroundColor=#ffffff;" target="valuevalidator" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="750" />
+              <mxPoint x="750" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RjbgfL-XHxmkR6jXhqU--1" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=gap;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="750" y="510" as="sourcePoint" />
+            <mxPoint x="800" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -8,7 +8,6 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace ObjectOrientedPractics.View.Tabs
 {
@@ -170,6 +169,21 @@ namespace ObjectOrientedPractics.View.Tabs
             if (CategoryComboBox.SelectedItem is Category category)
             {
                 _currentItem.Category = category;
+            }
+        }
+
+        /// <summary>
+        /// Возвращает и задаёт список товаров, отображаемый на вкладке.
+        /// </summary>
+        public List<Item> Items
+        {
+            get { return _items; }
+            set
+            {
+                _items = value ?? new List<Item>();
+                ItemsListBox.Items.Clear();
+                ItemsListBox.Items.AddRange(_items.ToArray());
+                ClearFields();
             }
         }
     }

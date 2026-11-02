@@ -28,6 +28,35 @@ namespace ObjectOrientedPractics.Model
         private string _fullname;
 
         /// <summary>
+        /// Адрес доставки для покупателя.
+        /// </summary>
+        private Address _address;
+
+        /// <summary>
+        /// Корзина товаров покупателя.
+        /// </summary>
+        private Cart _cart;
+
+        /// <summary>
+        /// Список заказов покупателя.
+        /// </summary>
+        private List<Order> _orders;
+
+        /// <summary>
+        /// Возвращает и задаёт корзину покупателя.
+        /// </summary>
+        public Cart Cart {get; set;}
+
+        /// <summary>
+        /// Возвращает и задаёт список заказов покупателя.
+        /// </summary>
+        public List<Order> Orders
+        {
+            get { return _orders; }
+            set { _orders = value; }
+        }
+
+        /// <summary>
         /// Возвращает уникальный номер(id) покупателя.
         /// </summary>
         public int Id
@@ -49,17 +78,21 @@ namespace ObjectOrientedPractics.Model
         }
 
         /// <summary>
-        /// Адрес доставки для покупателя.
-        /// </summary>
-        private Address _address;
-
-        /// <summary>
-        /// Возвращает и задаёт адрес доставки для покупателя.
+        /// Возвращает и задаёт адрес доставки.
         /// </summary>
         public Address Address
         {
             get { return _address; }
-            set { _address = value ?? throw new ArgumentNullException(nameof(Address)); }
+            set
+            {
+                if (value == null)
+                    throw new ArgumentNullException(nameof(Address));
+
+                // Часть создаётся внутри целого: внешний объект покупателем не используется.
+                _address = new Address(
+                    value.Index, value.Country, value.City,
+                    value.Street, value.Building, value.Apartment);
+            }
         }
 
         /// <summary>
@@ -72,6 +105,8 @@ namespace ObjectOrientedPractics.Model
             Fullname = fullname;
             Address = address;
             _id = ++_idCounter;
+            _cart = new Cart();
+            _orders = new List<Order>();
         }
 
         /// <summary>

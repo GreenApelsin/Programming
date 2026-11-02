@@ -42,14 +42,19 @@
             this.StreetTextBox = new System.Windows.Forms.TextBox();
             this.BuildingTextBox = new System.Windows.Forms.TextBox();
             this.ApartmentTextBox = new System.Windows.Forms.TextBox();
-            this.addressToolTip = new System.Windows.Forms.ToolTip(this.components);
+            this.AddressToolTip = new System.Windows.Forms.ToolTip(this.components);
+            this.AddressTableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
+            this.AddressTableLayoutPanel.SuspendLayout();
             this.SuspendLayout();
             // 
             // DeliveryAddressLabel
             // 
+            this.DeliveryAddressLabel.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.DeliveryAddressLabel.AutoSize = true;
+            this.AddressTableLayoutPanel.SetColumnSpan(this.DeliveryAddressLabel, 4);
             this.DeliveryAddressLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.DeliveryAddressLabel.Location = new System.Drawing.Point(47, 36);
+            this.DeliveryAddressLabel.Location = new System.Drawing.Point(3, 3);
+            this.DeliveryAddressLabel.Margin = new System.Windows.Forms.Padding(3);
             this.DeliveryAddressLabel.Name = "DeliveryAddressLabel";
             this.DeliveryAddressLabel.Size = new System.Drawing.Size(98, 13);
             this.DeliveryAddressLabel.TabIndex = 0;
@@ -57,8 +62,10 @@
             // 
             // PostIndexLabel
             // 
+            this.PostIndexLabel.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.PostIndexLabel.AutoSize = true;
-            this.PostIndexLabel.Location = new System.Drawing.Point(47, 98);
+            this.PostIndexLabel.Location = new System.Drawing.Point(3, 25);
+            this.PostIndexLabel.Margin = new System.Windows.Forms.Padding(3);
             this.PostIndexLabel.Name = "PostIndexLabel";
             this.PostIndexLabel.Size = new System.Drawing.Size(60, 13);
             this.PostIndexLabel.TabIndex = 1;
@@ -66,8 +73,10 @@
             // 
             // CountryLabel
             // 
+            this.CountryLabel.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.CountryLabel.AutoSize = true;
-            this.CountryLabel.Location = new System.Drawing.Point(47, 154);
+            this.CountryLabel.Location = new System.Drawing.Point(3, 51);
+            this.CountryLabel.Margin = new System.Windows.Forms.Padding(3);
             this.CountryLabel.Name = "CountryLabel";
             this.CountryLabel.Size = new System.Drawing.Size(46, 13);
             this.CountryLabel.TabIndex = 2;
@@ -75,8 +84,10 @@
             // 
             // CityLabel
             // 
+            this.CityLabel.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.CityLabel.AutoSize = true;
-            this.CityLabel.Location = new System.Drawing.Point(371, 150);
+            this.CityLabel.Location = new System.Drawing.Point(452, 51);
+            this.CityLabel.Margin = new System.Windows.Forms.Padding(3);
             this.CityLabel.Name = "CityLabel";
             this.CityLabel.Size = new System.Drawing.Size(27, 13);
             this.CityLabel.TabIndex = 3;
@@ -84,8 +95,10 @@
             // 
             // StreetLabel
             // 
+            this.StreetLabel.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.StreetLabel.AutoSize = true;
-            this.StreetLabel.Location = new System.Drawing.Point(47, 225);
+            this.StreetLabel.Location = new System.Drawing.Point(3, 77);
+            this.StreetLabel.Margin = new System.Windows.Forms.Padding(3);
             this.StreetLabel.Name = "StreetLabel";
             this.StreetLabel.Size = new System.Drawing.Size(38, 13);
             this.StreetLabel.TabIndex = 4;
@@ -94,7 +107,8 @@
             // BuildingLabel
             // 
             this.BuildingLabel.AutoSize = true;
-            this.BuildingLabel.Location = new System.Drawing.Point(47, 303);
+            this.BuildingLabel.Location = new System.Drawing.Point(3, 100);
+            this.BuildingLabel.Margin = new System.Windows.Forms.Padding(3);
             this.BuildingLabel.Name = "BuildingLabel";
             this.BuildingLabel.Size = new System.Drawing.Size(47, 13);
             this.BuildingLabel.TabIndex = 5;
@@ -103,7 +117,8 @@
             // ApartmentLabel
             // 
             this.ApartmentLabel.AutoSize = true;
-            this.ApartmentLabel.Location = new System.Drawing.Point(271, 299);
+            this.ApartmentLabel.Location = new System.Drawing.Point(452, 100);
+            this.ApartmentLabel.Margin = new System.Windows.Forms.Padding(3);
             this.ApartmentLabel.Name = "ApartmentLabel";
             this.ApartmentLabel.Size = new System.Drawing.Size(58, 13);
             this.ApartmentLabel.TabIndex = 6;
@@ -111,67 +126,102 @@
             // 
             // PostIndexTextBox
             // 
-            this.PostIndexTextBox.Location = new System.Drawing.Point(122, 95);
+            this.PostIndexTextBox.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.PostIndexTextBox.Location = new System.Drawing.Point(69, 22);
             this.PostIndexTextBox.Name = "PostIndexTextBox";
             this.PostIndexTextBox.Size = new System.Drawing.Size(173, 20);
             this.PostIndexTextBox.TabIndex = 7;
             // 
             // CountryTextBox
             // 
-            this.CountryTextBox.Location = new System.Drawing.Point(122, 147);
+            this.CountryTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
+            this.CountryTextBox.Location = new System.Drawing.Point(69, 48);
             this.CountryTextBox.Name = "CountryTextBox";
-            this.CountryTextBox.Size = new System.Drawing.Size(227, 20);
+            this.CountryTextBox.Size = new System.Drawing.Size(377, 20);
             this.CountryTextBox.TabIndex = 8;
             // 
             // CityTextBox
             // 
-            this.CityTextBox.Location = new System.Drawing.Point(419, 147);
+            this.CityTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
+            this.CityTextBox.Location = new System.Drawing.Point(516, 48);
             this.CityTextBox.Name = "CityTextBox";
-            this.CityTextBox.Size = new System.Drawing.Size(227, 20);
+            this.CityTextBox.Size = new System.Drawing.Size(377, 20);
             this.CityTextBox.TabIndex = 9;
             // 
             // StreetTextBox
             // 
-            this.StreetTextBox.Location = new System.Drawing.Point(122, 218);
+            this.StreetTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
+            this.AddressTableLayoutPanel.SetColumnSpan(this.StreetTextBox, 3);
+            this.StreetTextBox.Location = new System.Drawing.Point(69, 74);
             this.StreetTextBox.Name = "StreetTextBox";
-            this.StreetTextBox.Size = new System.Drawing.Size(524, 20);
+            this.StreetTextBox.Size = new System.Drawing.Size(824, 20);
             this.StreetTextBox.TabIndex = 10;
             // 
             // BuildingTextBox
             // 
-            this.BuildingTextBox.Location = new System.Drawing.Point(122, 296);
+            this.BuildingTextBox.Location = new System.Drawing.Point(69, 100);
             this.BuildingTextBox.Name = "BuildingTextBox";
-            this.BuildingTextBox.Size = new System.Drawing.Size(108, 20);
+            this.BuildingTextBox.Size = new System.Drawing.Size(173, 20);
             this.BuildingTextBox.TabIndex = 11;
             // 
             // ApartmentTextBox
             // 
-            this.ApartmentTextBox.Location = new System.Drawing.Point(359, 296);
+            this.ApartmentTextBox.Location = new System.Drawing.Point(516, 100);
             this.ApartmentTextBox.Name = "ApartmentTextBox";
             this.ApartmentTextBox.Size = new System.Drawing.Size(108, 20);
             this.ApartmentTextBox.TabIndex = 12;
             // 
-            // addressControl
+            // AddressToolTip
+            // 
+            this.AddressToolTip.AutoPopDelay = 5000;
+            this.AddressToolTip.InitialDelay = 500;
+            this.AddressToolTip.ReshowDelay = 100;
+            this.AddressToolTip.ShowAlways = true;
+            // 
+            // AddressTableLayoutPanel
+            // 
+            this.AddressTableLayoutPanel.ColumnCount = 4;
+            this.AddressTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            this.AddressTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.AddressTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            this.AddressTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.AddressTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.AddressTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.AddressTableLayoutPanel.Controls.Add(this.DeliveryAddressLabel, 0, 0);
+            this.AddressTableLayoutPanel.Controls.Add(this.PostIndexLabel, 0, 1);
+            this.AddressTableLayoutPanel.Controls.Add(this.CityLabel, 2, 2);
+            this.AddressTableLayoutPanel.Controls.Add(this.StreetLabel, 0, 3);
+            this.AddressTableLayoutPanel.Controls.Add(this.BuildingLabel, 0, 4);
+            this.AddressTableLayoutPanel.Controls.Add(this.ApartmentLabel, 2, 4);
+            this.AddressTableLayoutPanel.Controls.Add(this.PostIndexTextBox, 1, 1);
+            this.AddressTableLayoutPanel.Controls.Add(this.CityTextBox, 3, 2);
+            this.AddressTableLayoutPanel.Controls.Add(this.StreetTextBox, 1, 3);
+            this.AddressTableLayoutPanel.Controls.Add(this.BuildingTextBox, 1, 4);
+            this.AddressTableLayoutPanel.Controls.Add(this.ApartmentTextBox, 3, 4);
+            this.AddressTableLayoutPanel.Controls.Add(this.CountryTextBox, 1, 2);
+            this.AddressTableLayoutPanel.Controls.Add(this.CountryLabel, 0, 2);
+            this.AddressTableLayoutPanel.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.AddressTableLayoutPanel.Location = new System.Drawing.Point(0, 0);
+            this.AddressTableLayoutPanel.Name = "AddressTableLayoutPanel";
+            this.AddressTableLayoutPanel.RowCount = 5;
+            this.AddressTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.AddressTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.AddressTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.AddressTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.AddressTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.AddressTableLayoutPanel.Size = new System.Drawing.Size(896, 465);
+            this.AddressTableLayoutPanel.TabIndex = 13;
+            // 
+            // AddressControl
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.Controls.Add(this.ApartmentTextBox);
-            this.Controls.Add(this.BuildingTextBox);
-            this.Controls.Add(this.StreetTextBox);
-            this.Controls.Add(this.CityTextBox);
-            this.Controls.Add(this.CountryTextBox);
-            this.Controls.Add(this.PostIndexTextBox);
-            this.Controls.Add(this.ApartmentLabel);
-            this.Controls.Add(this.BuildingLabel);
-            this.Controls.Add(this.StreetLabel);
-            this.Controls.Add(this.CityLabel);
-            this.Controls.Add(this.CountryLabel);
-            this.Controls.Add(this.PostIndexLabel);
-            this.Controls.Add(this.DeliveryAddressLabel);
-            this.Name = "addressControl";
-            this.Size = new System.Drawing.Size(1012, 503);
+            this.Controls.Add(this.AddressTableLayoutPanel);
+            this.Name = "AddressControl";
+            this.Size = new System.Drawing.Size(896, 465);
+            this.AddressTableLayoutPanel.ResumeLayout(false);
+            this.AddressTableLayoutPanel.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
@@ -190,6 +240,7 @@
         private System.Windows.Forms.TextBox StreetTextBox;
         private System.Windows.Forms.TextBox BuildingTextBox;
         private System.Windows.Forms.TextBox ApartmentTextBox;
-        private System.Windows.Forms.ToolTip addressToolTip;
+        private System.Windows.Forms.ToolTip AddressToolTip;
+        private System.Windows.Forms.TableLayoutPanel AddressTableLayoutPanel;
     }
 }

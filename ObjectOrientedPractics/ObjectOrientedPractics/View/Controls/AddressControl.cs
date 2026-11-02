@@ -8,7 +8,6 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 using ObjectOrientedPractics.Services;
 
 namespace ObjectOrientedPractics.View.Controls
@@ -19,7 +18,7 @@ namespace ObjectOrientedPractics.View.Controls
     public partial class AddressControl : UserControl
     {
         /// <summary>
-        /// Инициализирует пустой адрес.
+        /// Адрес, отображаемый в элементе управления.
         /// </summary>
         private Address _address = new Address();
 
@@ -70,7 +69,7 @@ namespace ObjectOrientedPractics.View.Controls
         }
 
         /// <summary>
-        /// Создает экземпляр класса <see cref="addressControl"/>.
+        /// Создает экземпляр класса <see cref="AddressControl"/>.
         /// </summary>
         public AddressControl()
         {
@@ -172,7 +171,7 @@ namespace ObjectOrientedPractics.View.Controls
         private void SetError(Control control, string message)
         {
             control.BackColor = AppColors.ValidError;
-            addressToolTip.SetToolTip(control, message);
+            AddressToolTip.SetToolTip(control, message);
         }
 
         /// <summary>
@@ -182,7 +181,7 @@ namespace ObjectOrientedPractics.View.Controls
         private void ClearError(Control control)
         {
             control.BackColor = AppColors.ValidOk;
-            addressToolTip.SetToolTip(control, string.Empty);
+            AddressToolTip.SetToolTip(control, string.Empty);
         }
 
 

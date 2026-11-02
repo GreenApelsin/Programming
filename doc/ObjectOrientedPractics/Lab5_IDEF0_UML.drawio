@@ -1,0 +1,564 @@
+<mxfile host="app.diagrams.net" agent="claude" pages="3">
+  <diagram id="pg1" name="A0 Контекстная диаграмма">
+    <mxGraphModel dx="1866" dy="1791" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p1_2" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;strokeWidth=2;strokeColor=#000000;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="" vertex="1">
+          <mxGeometry height="880" width="1580" x="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_9" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;strokeWidth=2;strokeColor=#000000;fillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=1;rounded=0;" value="Осуществлять деятельность&lt;br&gt;мебельной фабрики" vertex="1">
+          <mxGeometry height="240" width="360" x="620" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_10" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;fontStyle=1;" value="A0" vertex="1">
+          <mxGeometry height="18" width="42" x="934" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_11" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.0000;entryY=0.2500;entryDx=0;entryDy=0;entryPerimeter=0;" target="p1_9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="330" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_12" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.0000;entryY=0.7083;entryDx=0;entryDy=0;entryPerimeter=0;" target="p1_9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="440" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_13" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.2222;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p1_9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="50" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_14" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.7778;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p1_9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="900" y="50" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_15" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.2222;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p1_9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="790" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_16" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.7778;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p1_9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="900" y="790" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_17" edge="1" parent="1" source="p1_9" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.1875;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1560" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_18" edge="1" parent="1" source="p1_9" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.4375;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1560" y="375" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_19" edge="1" parent="1" source="p1_9" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.6875;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1560" y="435" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_20" edge="1" parent="1" source="p1_9" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.9167;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1560" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p1_21" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Запрос клиента на изготовление или покупку мебели" vertex="1">
+          <mxGeometry height="30" width="520" x="60" y="296" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_22" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Материалы и комплектующие с товарной накладной" vertex="1">
+          <mxGeometry height="30" width="520" x="60" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_23" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;spacing=2;" value="Законодательство и нормативные требования" vertex="1">
+          <mxGeometry height="54" width="190" x="605" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_24" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;spacing=2;" value="Стандарты и регламенты фабрики" vertex="1">
+          <mxGeometry height="54" width="190" x="805" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_25" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;spacing=2;" value="Персонал фабрики" vertex="1">
+          <mxGeometry height="54" width="190" x="605" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_26" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;spacing=2;" value="Оборудование, склад и частично автоматизированный учёт" vertex="1">
+          <mxGeometry height="54" width="190" x="805" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_27" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Готовая мебель, переданная заказчику" vertex="1">
+          <mxGeometry height="28" width="550" x="1000" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_28" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Отчёт по производству за смену" vertex="1">
+          <mxGeometry height="28" width="550" x="1000" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_29" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Заявка поставщику" vertex="1">
+          <mxGeometry height="28" width="550" x="1000" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_30" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Отказ клиенту (условия заказа не согласованы)" vertex="1">
+          <mxGeometry height="28" width="550" x="1000" y="459" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_31" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=left;verticalAlign=top;strokeColor=none;fillColor=none;spacing=2;" value="Цель модели: описать текущие (AS-IS) процессы ООО «Мебельная фабрика Восточная» для выявления узких мест (бумажный документооборот) и обоснования автоматизации.&lt;br&gt;Точка зрения: директор (руководитель) предприятия." vertex="1">
+          <mxGeometry height="100" width="530" x="30" y="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="pg2" name="A0 Декомпозиция (A1-A5)">
+    <mxGraphModel dx="3466" dy="1791" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p2_2" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;strokeWidth=2;strokeColor=#000000;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="" vertex="1">
+          <mxGeometry height="950" width="1580" x="-10" y="-60" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_9" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;strokeWidth=2;strokeColor=#000000;fillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=1;rounded=0;" value="Работать с&lt;br&gt;заказчиками" vertex="1">
+          <mxGeometry height="100" width="200" x="190" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_10" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;fontStyle=1;" value="A1" vertex="1">
+          <mxGeometry height="18" width="42" x="344" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_11" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;strokeWidth=2;strokeColor=#000000;fillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=1;rounded=0;" value="Работать с&lt;br&gt;поставщиками" vertex="1">
+          <mxGeometry height="100" width="200" x="440" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_12" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;fontStyle=1;" value="A2" vertex="1">
+          <mxGeometry height="18" width="42" x="594" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_13" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;strokeWidth=2;strokeColor=#000000;fillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=1;rounded=0;" value="Планировать&lt;br&gt;производство" vertex="1">
+          <mxGeometry height="100" width="200" x="690" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_14" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;fontStyle=1;" value="A3" vertex="1">
+          <mxGeometry height="18" width="42" x="844" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_15" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;strokeWidth=2;strokeColor=#000000;fillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=1;rounded=0;" value="Осуществлять&lt;br&gt;производство мебели" vertex="1">
+          <mxGeometry height="100" width="200" x="940" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_16" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;fontStyle=1;" value="A4" vertex="1">
+          <mxGeometry height="18" width="42" x="1094" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_17" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;strokeWidth=2;strokeColor=#000000;fillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=1;rounded=0;" value="Реализовывать&lt;br&gt;готовую продукцию" vertex="1">
+          <mxGeometry height="100" width="200" x="1190" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_18" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;fontStyle=1;" value="A5" vertex="1">
+          <mxGeometry height="18" width="42" x="1344" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_19" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="52" as="sourcePoint" />
+            <mxPoint x="1250" y="52" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_20" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.3000;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="52" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_21" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.3000;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="52" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_22" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.3000;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_17" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1250" y="52" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_23" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="840" y="80" as="sourcePoint" />
+            <mxPoint x="1090" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_24" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.7500;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_13" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="840" y="80" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_25" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.7500;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_15" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1090" y="80" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_26" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="752" as="sourcePoint" />
+            <mxPoint x="1250" y="752" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_27" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.3000;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="752" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_28" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.3000;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="752" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_29" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.3000;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="779.5" y="752" as="sourcePoint" />
+            <mxPoint x="779.5" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_30" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.3000;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_15" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1000" y="752" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_31" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.3000;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_17" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1250" y="752" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_32" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="780" as="sourcePoint" />
+            <mxPoint x="1330" y="782" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_33" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.7000;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="580" y="782" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_34" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.7000;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_15" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1080" y="782" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_35" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.7000;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_17" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1330" y="782" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_36" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.0000;entryY=0.5000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="150" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_37" edge="1" parent="1" source="p2_9" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.2000;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_38" edge="1" parent="1" source="p2_9" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.5000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.7000;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_17" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1330" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_39" edge="1" parent="1" source="p2_9" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.8000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0000;entryY=0.7500;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_13" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="180" />
+              <mxPoint x="660" y="435" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_40" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.0000;entryY=0.2500;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="415" y="255" />
+            </Array>
+            <mxPoint x="415" y="180" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_41" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.0000;entryY=0.7500;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="305" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_42" edge="1" parent="1" source="p2_11" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.2000;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_43" edge="1" parent="1" source="p2_11" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.5000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0000;entryY=0.2500;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_15" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="905" y="280" />
+              <mxPoint x="905" y="515" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_44" edge="1" parent="1" source="p2_11" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.8500;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0000;entryY=0.2500;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_13" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="675" y="315" />
+              <mxPoint x="675" y="385" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_45" edge="1" parent="1" source="p2_13" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.5000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.014;entryY=0.688;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_15" value="">
+          <mxGeometry relative="1" x="0.3706" as="geometry">
+            <Array as="points">
+              <mxPoint x="920" y="410" />
+              <mxPoint x="920" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_46" edge="1" parent="1" source="p2_15" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.3000;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_48" edge="1" parent="1" source="p2_15" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.8000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0000;entryY=0.5000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p2_17" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1170" y="570" />
+              <mxPoint x="1170" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_49" edge="1" parent="1" source="p2_17" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.5000;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2_50" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Запрос клиента" vertex="1">
+          <mxGeometry height="30" width="162" x="24" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_51" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Материалы и комплектующие с товарной накладной" vertex="1">
+          <mxGeometry height="42" width="212" x="24" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_52" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Законодательство и нормативные требования" vertex="1">
+          <mxGeometry height="22" width="420" x="590" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_53" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Стандарты и регламенты фабрики" vertex="1">
+          <mxGeometry height="20" width="230" x="865" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_54" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Персонал фабрики" vertex="1">
+          <mxGeometry height="22" width="225" x="344" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_55" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Оборудование, склад и частично автоматизированный учёт" vertex="1">
+          <mxGeometry height="22" width="440" x="655" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_56" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;spacing=2;" value="Договор с клиентом" vertex="1">
+          <mxGeometry height="24" width="115" x="545" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_57" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;spacing=2;" value="Заказ на производство" vertex="1">
+          <mxGeometry height="24" width="145" x="510" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_58" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=10;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Отказ клиенту (условия не согласованы)" vertex="1">
+          <mxGeometry height="30" width="185" x="1385" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_59" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Заявка поставщику" vertex="1">
+          <mxGeometry height="30" width="185" x="1385" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_60" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=10;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;spacing=2;" value="Материалы, зарезервированные под заказ" vertex="1">
+          <mxGeometry height="18" width="145" x="682" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_61" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=10;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;spacing=2;" value="Информация о наличии материалов" vertex="1">
+          <mxGeometry height="44" width="74" x="584" y="333" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_62" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=10;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;spacing=2;" value="Задания на&lt;br&gt;производство" vertex="1">
+          <mxGeometry height="28" width="82" x="928" y="401" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_64" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Отчёт по производству за смену" vertex="1">
+          <mxGeometry height="30" width="185" x="1385" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_65" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=10;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Готовая&lt;br&gt;мебель" vertex="1">
+          <mxGeometry height="30" width="72" x="1174" y="572" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_66" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Мебель, переданная заказчику" vertex="1">
+          <mxGeometry height="30" width="175" x="1395" y="638" as="geometry" />
+        </mxCell>
+        <mxCell id="3ti7XkXW38kO3dYy0W-F-1" edge="1" parent="1" source="p2_52" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.237;exitY=0.875;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" x="-0.0895" as="geometry">
+            <Array as="points" />
+            <mxPoint x="690" as="sourcePoint" />
+            <mxPoint x="690" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3ti7XkXW38kO3dYy0W-F-3" edge="1" parent="1" source="p2_53" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.457;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" x="0.7929" as="geometry">
+            <Array as="points" />
+            <mxPoint x="970" y="60" as="sourcePoint" />
+            <mxPoint x="970" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3ti7XkXW38kO3dYy0W-F-4" edge="1" parent="1" source="p2_55" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=0.487;exitY=0.109;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1250" y="762" as="sourcePoint" />
+            <mxPoint x="869.28" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3ti7XkXW38kO3dYy0W-F-5" edge="1" parent="1" source="p2_54" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+          <mxGeometry relative="1" x="-0.3823" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="800" />
+            </Array>
+            <mxPoint x="860" y="822" as="sourcePoint" />
+            <mxPoint x="400" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="pg3" name="A1 Работать с заказчиками">
+    <mxGraphModel dx="1866" dy="891" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p3_2" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;strokeWidth=2;strokeColor=#000000;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="" vertex="1">
+          <mxGeometry height="894" width="1580" x="10" y="3" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_9" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;strokeWidth=2;strokeColor=#000000;fillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=1;rounded=0;" value="Принять запрос и&lt;br&gt;согласовать условия&lt;br&gt;заказа" vertex="1">
+          <mxGeometry height="100" width="200" x="190" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_10" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;fontStyle=1;" value="A11" vertex="1">
+          <mxGeometry height="18" width="42" x="344" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_11" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;strokeWidth=2;strokeColor=#000000;fillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=1;rounded=0;" value="Согласовать ТЗ" vertex="1">
+          <mxGeometry height="100" width="200" x="440" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_12" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;fontStyle=1;" value="A12" vertex="1">
+          <mxGeometry height="18" width="42" x="594" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_13" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;strokeWidth=2;strokeColor=#000000;fillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=1;rounded=0;" value="Заключить договор&lt;br&gt;с клиентом" vertex="1">
+          <mxGeometry height="100" width="200" x="690" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_14" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;fontStyle=1;" value="A13" vertex="1">
+          <mxGeometry height="18" width="42" x="844" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_15" parent="1" style="html=1;whiteSpace=wrap;fontSize=12;strokeWidth=2;strokeColor=#000000;fillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=1;rounded=0;" value="Сформировать заказ&lt;br&gt;на производство" vertex="1">
+          <mxGeometry height="100" width="200" x="940" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_16" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;fontStyle=1;" value="A14" vertex="1">
+          <mxGeometry height="18" width="42" x="1094" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_17" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="60" as="sourcePoint" />
+            <mxPoint x="1009.44" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_18" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.3500;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p3_9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="60" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_19" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.3500;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="518" y="60" as="sourcePoint" />
+            <mxPoint x="518" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_20" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.8500;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p3_13" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="60" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_21" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.3500;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p3_15" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1010" y="60" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_22" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="760" as="sourcePoint" />
+            <mxPoint x="1090" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_23" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.7500;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p3_9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="760" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_24" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.7500;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="550" y="760" as="sourcePoint" />
+            <mxPoint x="550" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_25" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.7500;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="799" y="760" as="sourcePoint" />
+            <mxPoint x="799" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_26" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.7500;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p3_15" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1090" y="760" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_27" edge="1" parent="1" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.0000;entryY=0.4000;entryDx=0;entryDy=0;entryPerimeter=0;" target="p3_9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="170" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_29" edge="1" parent="1" source="p3_9" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.8000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0000;entryY=0.2500;entryDx=0;entryDy=0;entryPerimeter=0;" target="p3_11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="415" y="210" />
+              <mxPoint x="415" y="295" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_30" edge="1" parent="1" source="p3_11" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.3000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.0000;entryY=0.2500;entryDx=0;entryDy=0;entryPerimeter=0;" target="p3_13" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="300" />
+              <mxPoint x="680" y="435" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_31" edge="1" parent="1" source="p3_11" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;curved=0;" target="p3_41" value="">
+          <mxGeometry relative="1" x="-0.4348" as="geometry">
+            <Array as="points">
+              <mxPoint x="1110" y="340" />
+            </Array>
+            <mxPoint x="1570" y="345" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_33" edge="1" parent="1" source="p3_13" style="html=1;rounded=0;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="p3_15" value="">
+          <mxGeometry relative="1" x="-0.1351" as="geometry">
+            <Array as="points">
+              <mxPoint x="920" y="460" />
+              <mxPoint x="920" y="600" />
+            </Array>
+            <mxPoint x="915" y="435" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_34" edge="1" parent="1" source="p3_15" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;exitX=1.0000;exitY=0.5000;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1570" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3_35" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Запрос клиента" vertex="1">
+          <mxGeometry height="28" width="162" x="24" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_36" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Законодательство и нормативные требования" vertex="1">
+          <mxGeometry height="22" width="420" x="480" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_37" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Менеджер по продажам" vertex="1">
+          <mxGeometry height="22" width="150" x="660" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_38" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=10;align=center;verticalAlign=middle;strokeColor=none;fillColor=#ffffff;spacing=2;" value="Согласованные условия заказа" vertex="1">
+          <mxGeometry height="80" width="70" x="600" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_39" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=10;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Разногласия по условиям заказа" vertex="1">
+          <mxGeometry height="34" width="100" x="418" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_41" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Отказ клиенту (условия заказа не согласованы)" vertex="1">
+          <mxGeometry height="28" width="400" x="1160" y="312" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_43" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=11;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Заказ на производство" vertex="1">
+          <mxGeometry height="28" width="400" x="1160" y="568" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_44" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=10;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=2;" value="Договор с&lt;br&gt;клиентом" vertex="1">
+          <mxGeometry height="30" width="86" x="920" y="498" as="geometry" />
+        </mxCell>
+        <mxCell id="gbjYJhkPhSF9dbw5xGAe-1" edge="1" parent="1" source="p3_36" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.3500;entryY=0.0000;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.366;exitY=1.045;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="634.5" y="-10" as="sourcePoint" />
+            <mxPoint x="634.5" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gbjYJhkPhSF9dbw5xGAe-2" edge="1" parent="1" source="p3_37" style="html=1;rounded=0;edgeStyle=none;strokeWidth=2;strokeColor=#000000;endArrow=block;endFill=1;entryX=0.7500;entryY=1.0000;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.397;exitY=-0.015;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="870" as="sourcePoint" />
+            <mxPoint x="720" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

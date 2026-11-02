@@ -79,7 +79,7 @@ namespace ObjectOrientedPractics.View.Tabs
 
             string fullname = FullNameTextBox.Text.Trim();
 
-            // Берем адрес. Если внутри AddressControl есть ошибки, он вернет null.
+            // Берем адрес: если внутри AddressControl есть ошибки, вернёт null.
             Address address = addressControl.Address;
             if (address == null)
             {
@@ -138,6 +138,21 @@ namespace ObjectOrientedPractics.View.Tabs
             }
             else
             {
+                ClearFields();
+            }
+        }
+
+        /// <summary>
+        /// Возвращает и задаёт список товаров, отображаемый на вкладке.
+        /// </summary>
+        public List<Customer> Customers
+        {
+            get { return _customers; }
+            set
+            {
+                _customers = value ?? new List<Customer>();
+                CustomersListBox.Items.Clear();
+                CustomersListBox.Items.AddRange(_customers.ToArray());
                 ClearFields();
             }
         }
