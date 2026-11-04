@@ -124,6 +124,14 @@ namespace ObjectOrientedPractics.Model
         }
 
         /// <summary>
+        /// Возвращает адрес одной строкой.
+        /// </summary>
+        public override string ToString()
+        {
+            return $"{Index}, {Country}, {City}, {Street}, {Building}, {Apartment}";
+        }
+
+        /// <summary>
         /// Создаёт пустой экземпляр класса <see cref="Address"/>.
         /// </summary>
         public Address()

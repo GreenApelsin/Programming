@@ -143,8 +143,6 @@ namespace ObjectOrientedPractics.View.Tabs
             }
         }
 
-        [Browsable(false)]
-        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         /// <summary>
         /// Возвращает и задаёт список покупателей, отображаемый на вкладке.
         /// </summary>

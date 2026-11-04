@@ -23,6 +23,11 @@ namespace ObjectOrientedPractics.View.Controls
         private Address _address = new Address();
 
         /// <summary>
+        /// Режим "только для чтения".
+        /// </summary>
+        private bool _readOnly;
+
+        /// <summary>
         /// Возвращает и задаёт адрес.
         /// </summary>
         public Address Address
@@ -65,6 +70,24 @@ namespace ObjectOrientedPractics.View.Controls
                 ClearError(StreetTextBox);
                 ClearError(BuildingTextBox);
                 ClearError(ApartmentTextBox);
+            }
+        }
+
+        /// <summary>
+        /// Возвращает и задаёт режим "только для чтения" для всех полей адреса.
+        /// </summary>
+        public bool ReadOnly
+        {
+            get { return _readOnly; }
+            set
+            {
+                _readOnly = value;
+                PostIndexTextBox.ReadOnly = value;
+                CountryTextBox.ReadOnly = value;
+                CityTextBox.ReadOnly = value;
+                StreetTextBox.ReadOnly = value;
+                BuildingTextBox.ReadOnly = value;
+                ApartmentTextBox.ReadOnly = value;
             }
         }
 

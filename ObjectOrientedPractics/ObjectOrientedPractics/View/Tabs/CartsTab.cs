@@ -13,15 +13,11 @@ namespace ObjectOrientedPractics.View.Tabs
 {
     public partial class CartsTab : UserControl
     {
-        [Browsable(false)]
-        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         /// <summary>
         /// Возвращает и задаёт список товаров.
         /// </summary>
         public List<Item> Items { get; set; }
 
-        [Browsable(false)]
-        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         /// <summary>
         /// Возвращает и задаёт список покупателей.
         /// </summary>
@@ -84,7 +80,7 @@ namespace ObjectOrientedPractics.View.Tabs
         /// <summary>
         /// Показывает товары из корзины выбранного покупателя.
         /// </summary>
-        private void CustomersComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        private void CustomerComboBox_SelectedIndexChanged(object sender, EventArgs e)
         {
             if (CustomerComboBox.SelectedItem is Customer customer)
             {
@@ -141,6 +137,9 @@ namespace ObjectOrientedPractics.View.Tabs
             UpdateCartDisplay();
         }
 
+        /// <summary>
+        /// Создаёт заказ.
+        /// </summary>
         private void CreateOrderButton_Click(object sender, EventArgs e)
         {
             if (_currentCustomer == null)

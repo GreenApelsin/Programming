@@ -48,7 +48,6 @@ namespace ObjectOrientedPractics.Model
         public Cart Cart 
         {
             get { return _cart; }
-            set { _cart = value; }
         }
 
         /// <summary>
@@ -57,7 +56,6 @@ namespace ObjectOrientedPractics.Model
         public List<Order> Orders
         {
             get { return _orders; }
-            set { _orders = value; }
         }
 
         /// <summary>

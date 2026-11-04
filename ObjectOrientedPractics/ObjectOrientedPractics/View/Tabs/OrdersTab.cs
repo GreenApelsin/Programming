@@ -13,8 +13,6 @@ namespace ObjectOrientedPractics.View.Tabs
 {
     public partial class OrdersTab : UserControl
     {
-        [Browsable(false)]
-        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         /// <summary>
         /// Возвращает и задаёт список покупателей.
         /// </summary>
@@ -39,6 +37,7 @@ namespace ObjectOrientedPractics.View.Tabs
             _orders = new List<Order>();
             Customers = new List<Customer>();
             StatusComboBox.DataSource = Enum.GetValues(typeof(OrderStatus));
+            AddressControl.ReadOnly = true;
         }
 
         /// <summary>
@@ -66,7 +65,7 @@ namespace ObjectOrientedPractics.View.Tabs
             OrdersDataGridView.Rows.Clear();
             foreach (var order in _orders)
             {
-                string address = $"{order.Address.Index}, {order.Address.Country}, {order.Address.City}, {order.Address.Street}";
+                string address = order.Address.ToString();
 
                 OrdersDataGridView.Rows.Add(
                     order.Id,
@@ -78,6 +77,8 @@ namespace ObjectOrientedPractics.View.Tabs
                 );
             }
 
+            OrdersDataGridView.ClearSelection();
+            OrdersDataGridView.CurrentCell = null;
             ClearOrderInfo();
         }
 

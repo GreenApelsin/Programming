@@ -33,6 +33,11 @@ namespace ObjectOrientedPractics.Model
         private List<Item> _items;
 
         /// <summary>
+        /// Адрес доставки заказа.
+        /// </summary>
+        private Address _address;
+
+        /// <summary>
         /// Возвращает уникальный номер (id) заказа.
         /// </summary>
         public int Id
@@ -49,9 +54,27 @@ namespace ObjectOrientedPractics.Model
         }
 
         /// <summary>
-        /// Возвращает и задаёт адрес доставки заказа.
+        /// Возвращает и задаёт адрес доставки. Заказ хранит собственную копию адреса.
         /// </summary>
-        public Address Address { get; set; }
+        public Address Address
+        {
+            get { return _address; }
+            set
+            {
+                if (value == null)
+                {
+                    throw new ArgumentNullException(nameof(Address));
+                }
+
+                _address = new Address(
+                    value.Index,
+                    value.Country,
+                    value.City,
+                    value.Street,
+                    value.Building,
+                    value.Apartment);
+            }
+        }
 
         /// <summary>
         /// Возвращает и задаёт статус заказа.
