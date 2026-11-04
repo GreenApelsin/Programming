@@ -45,7 +45,11 @@ namespace ObjectOrientedPractics.Model
         /// <summary>
         /// Возвращает и задаёт корзину покупателя.
         /// </summary>
-        public Cart Cart {get; set;}
+        public Cart Cart 
+        {
+            get { return _cart; }
+            set { _cart = value; }
+        }
 
         /// <summary>
         /// Возвращает и задаёт список заказов покупателя.

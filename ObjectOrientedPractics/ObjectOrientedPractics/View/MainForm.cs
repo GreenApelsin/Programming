@@ -23,6 +23,25 @@ namespace ObjectOrientedPractics
             InitializeComponent();
             ItemsTabControl.Items = _store.Items;
             CustomersTabControl.Customers = _store.Customers;
+            CartsTabControl.Items = _store.Items;
+            CartsTabControl.Customers = _store.Customers;
+            ordersTab1.Customers = _store.Customers;
+        }
+
+
+        /// <summary>
+        /// Обновляет данные у страницы корзины.
+        /// </summary>
+        private void MainTabControl_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (MainTabControl.SelectedTab == tabPage3)
+            {
+                CartsTabControl.RefreshData();
+            }
+            if (MainTabControl.SelectedTab == tabPage4)
+            {
+                ordersTab1.RefreshData();
+            }
         }
     }
 }

@@ -1,0 +1,167 @@
+﻿using ObjectOrientedPractics.Model;
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace ObjectOrientedPractics.View.Tabs
+{
+    public partial class CartsTab : UserControl
+    {
+        [Browsable(false)]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+        /// <summary>
+        /// Возвращает и задаёт список товаров.
+        /// </summary>
+        public List<Item> Items { get; set; }
+
+        [Browsable(false)]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+        /// <summary>
+        /// Возвращает и задаёт список покупателей.
+        /// </summary>
+        public List<Customer> Customers { get; set; }
+
+        /// <summary>
+        /// Текущий выбранный покупатель.
+        /// </summary>
+        private Customer _currentCustomer;
+
+        /// <summary>
+        /// Создает экземпляр класса <see cref="CartsTab"/>.
+        /// </summary>
+        public CartsTab()
+        {
+            InitializeComponent();
+            Items = new List<Item>();
+            Customers = new List<Customer>();
+        }
+
+        /// <summary>
+        /// Обновляет данные на вкладке.
+        /// </summary>
+        public void RefreshData()
+        {
+            ItemsListBox.Items.Clear();
+            if (Items != null)
+            {
+                ItemsListBox.Items.AddRange(Items.ToArray());
+            }
+            CustomerComboBox.Items.Clear();
+            if (Customers != null)
+            {
+                CustomerComboBox.Items.AddRange(Customers.ToArray());
+            }
+
+            _currentCustomer = null;
+            CustomerComboBox.SelectedIndex = -1;
+            CartListBox.Items.Clear();
+            AmountValueLabel.Text = "0,00";
+        }
+
+        /// <summary>
+        /// Обновляет отображение корзины и суммы.
+        /// </summary>
+        private void UpdateCartDisplay()
+        {
+            CartListBox.Items.Clear();
+            if (_currentCustomer != null && _currentCustomer.Cart != null)
+            {
+                CartListBox.Items.AddRange(_currentCustomer.Cart.Items.ToArray());
+                AmountValueLabel.Text = _currentCustomer.Cart.Amount.ToString("C2"); // Формат валюты
+            }
+            else
+            {
+                AmountValueLabel.Text = "0,00";
+            }
+        }
+
+        /// <summary>
+        /// Показывает товары из корзины выбранного покупателя.
+        /// </summary>
+        private void CustomersComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (CustomerComboBox.SelectedItem is Customer customer)
+            {
+                _currentCustomer = customer;
+                UpdateCartDisplay();
+            }
+            else
+            {
+                _currentCustomer = null;
+                UpdateCartDisplay();
+            }
+        }
+
+        /// <summary>
+        /// Добавляет товар в корзину.
+        /// </summary>
+        private void AddToCartButton_Click(object sender, EventArgs e)
+        {
+            if (_currentCustomer == null)
+            {
+                MessageBox.Show("Сначала выберите покупателя!", "Ошибка");
+                return;
+            }
+
+            if (ItemsListBox.SelectedItem is Item selectedItem)
+            {
+                _currentCustomer.Cart.Items.Add(selectedItem);
+                UpdateCartDisplay();
+            }
+        }
+
+        /// <summary>
+        /// Удаляет товар из корзины.
+        /// </summary>
+        private void RemoveItemButton_Click(object sender, EventArgs e)
+        {
+            if (_currentCustomer == null) return;
+
+            if (CartListBox.SelectedItem is Item selectedItem)
+            {
+                _currentCustomer.Cart.Items.Remove(selectedItem);
+                UpdateCartDisplay();
+            }
+        }
+
+        /// <summary>
+        /// Удаляет все товары из корзины.
+        /// </summary>
+        private void ClearCartButton_Click(object sender, EventArgs e)
+        {
+            if (_currentCustomer == null) return;
+
+            _currentCustomer.Cart.Items.Clear();
+            UpdateCartDisplay();
+        }
+
+        private void CreateOrderButton_Click(object sender, EventArgs e)
+        {
+            if (_currentCustomer == null)
+            {
+                MessageBox.Show("Сначала выберите покупателя!", "Ошибка");
+                return;
+            }
+
+            if (_currentCustomer.Cart.Items.Count == 0)
+            {
+                MessageBox.Show("Корзина пуста!", "Ошибка");
+                return;
+            }
+
+            List<Item> orderItems = new List<Item>(_currentCustomer.Cart.Items);
+
+            Order newOrder = new Order(orderItems, _currentCustomer.Address);
+
+            _currentCustomer.Orders.Add(newOrder);
+            _currentCustomer.Cart.Items.Clear();
+            UpdateCartDisplay();
+        }
+    }
+}

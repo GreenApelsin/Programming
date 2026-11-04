@@ -2,6 +2,7 @@
 using ObjectOrientedPractics.View.Controls;
 using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Windows.Forms;
 
 namespace ObjectOrientedPractics.View.Tabs
@@ -142,8 +143,10 @@ namespace ObjectOrientedPractics.View.Tabs
             }
         }
 
+        [Browsable(false)]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         /// <summary>
-        /// Возвращает и задаёт список товаров, отображаемый на вкладке.
+        /// Возвращает и задаёт список покупателей, отображаемый на вкладке.
         /// </summary>
         public List<Customer> Customers
         {

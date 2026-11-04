@@ -38,14 +38,14 @@
             this.IdTextBox = new System.Windows.Forms.TextBox();
             this.FullNameTextBox = new System.Windows.Forms.TextBox();
             this.MainTableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
-            this.CustomersTableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
-            this.ButtonsFlowLayoutPanel = new System.Windows.Forms.FlowLayoutPanel();
             this.SelectedCustomerTableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
             this.addressControl = new ObjectOrientedPractics.View.Controls.AddressControl();
+            this.CustomersTableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
+            this.ButtonsFlowLayoutPanel = new System.Windows.Forms.FlowLayoutPanel();
             this.MainTableLayoutPanel.SuspendLayout();
+            this.SelectedCustomerTableLayoutPanel.SuspendLayout();
             this.CustomersTableLayoutPanel.SuspendLayout();
             this.ButtonsFlowLayoutPanel.SuspendLayout();
-            this.SelectedCustomerTableLayoutPanel.SuspendLayout();
             this.SuspendLayout();
             // 
             // CustomersLabel
@@ -153,35 +153,6 @@
             this.MainTableLayoutPanel.Size = new System.Drawing.Size(1315, 655);
             this.MainTableLayoutPanel.TabIndex = 12;
             // 
-            // CustomersTableLayoutPanel
-            // 
-            this.CustomersTableLayoutPanel.ColumnCount = 1;
-            this.CustomersTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.CustomersTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 20F));
-            this.CustomersTableLayoutPanel.Controls.Add(this.ButtonsFlowLayoutPanel, 0, 2);
-            this.CustomersTableLayoutPanel.Controls.Add(this.CustomersListBox, 0, 1);
-            this.CustomersTableLayoutPanel.Controls.Add(this.CustomersLabel, 0, 0);
-            this.CustomersTableLayoutPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.CustomersTableLayoutPanel.Location = new System.Drawing.Point(9, 9);
-            this.CustomersTableLayoutPanel.Name = "CustomersTableLayoutPanel";
-            this.CustomersTableLayoutPanel.RowCount = 3;
-            this.CustomersTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            this.CustomersTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.CustomersTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            this.CustomersTableLayoutPanel.Size = new System.Drawing.Size(515, 637);
-            this.CustomersTableLayoutPanel.TabIndex = 0;
-            // 
-            // ButtonsFlowLayoutPanel
-            // 
-            this.ButtonsFlowLayoutPanel.AutoSize = true;
-            this.ButtonsFlowLayoutPanel.Controls.Add(this.AddButton);
-            this.ButtonsFlowLayoutPanel.Controls.Add(this.RemoveButton);
-            this.ButtonsFlowLayoutPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ButtonsFlowLayoutPanel.Location = new System.Drawing.Point(3, 590);
-            this.ButtonsFlowLayoutPanel.Name = "ButtonsFlowLayoutPanel";
-            this.ButtonsFlowLayoutPanel.Size = new System.Drawing.Size(509, 44);
-            this.ButtonsFlowLayoutPanel.TabIndex = 1;
-            // 
             // SelectedCustomerTableLayoutPanel
             // 
             this.SelectedCustomerTableLayoutPanel.AutoSize = true;
@@ -216,6 +187,35 @@
             this.addressControl.Size = new System.Drawing.Size(770, 563);
             this.addressControl.TabIndex = 11;
             // 
+            // CustomersTableLayoutPanel
+            // 
+            this.CustomersTableLayoutPanel.ColumnCount = 1;
+            this.CustomersTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.CustomersTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.CustomersTableLayoutPanel.Controls.Add(this.ButtonsFlowLayoutPanel, 0, 2);
+            this.CustomersTableLayoutPanel.Controls.Add(this.CustomersListBox, 0, 1);
+            this.CustomersTableLayoutPanel.Controls.Add(this.CustomersLabel, 0, 0);
+            this.CustomersTableLayoutPanel.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.CustomersTableLayoutPanel.Location = new System.Drawing.Point(9, 9);
+            this.CustomersTableLayoutPanel.Name = "CustomersTableLayoutPanel";
+            this.CustomersTableLayoutPanel.RowCount = 3;
+            this.CustomersTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.CustomersTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.CustomersTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.CustomersTableLayoutPanel.Size = new System.Drawing.Size(515, 637);
+            this.CustomersTableLayoutPanel.TabIndex = 0;
+            // 
+            // ButtonsFlowLayoutPanel
+            // 
+            this.ButtonsFlowLayoutPanel.AutoSize = true;
+            this.ButtonsFlowLayoutPanel.Controls.Add(this.AddButton);
+            this.ButtonsFlowLayoutPanel.Controls.Add(this.RemoveButton);
+            this.ButtonsFlowLayoutPanel.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.ButtonsFlowLayoutPanel.Location = new System.Drawing.Point(3, 590);
+            this.ButtonsFlowLayoutPanel.Name = "ButtonsFlowLayoutPanel";
+            this.ButtonsFlowLayoutPanel.Size = new System.Drawing.Size(509, 44);
+            this.ButtonsFlowLayoutPanel.TabIndex = 1;
+            // 
             // CustomersTab
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -226,11 +226,11 @@
             this.Size = new System.Drawing.Size(1315, 655);
             this.MainTableLayoutPanel.ResumeLayout(false);
             this.MainTableLayoutPanel.PerformLayout();
+            this.SelectedCustomerTableLayoutPanel.ResumeLayout(false);
+            this.SelectedCustomerTableLayoutPanel.PerformLayout();
             this.CustomersTableLayoutPanel.ResumeLayout(false);
             this.CustomersTableLayoutPanel.PerformLayout();
             this.ButtonsFlowLayoutPanel.ResumeLayout(false);
-            this.SelectedCustomerTableLayoutPanel.ResumeLayout(false);
-            this.SelectedCustomerTableLayoutPanel.PerformLayout();
             this.ResumeLayout(false);
 
         }
