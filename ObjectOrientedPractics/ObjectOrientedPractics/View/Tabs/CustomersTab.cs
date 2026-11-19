@@ -91,6 +91,7 @@ namespace ObjectOrientedPractics.View.Tabs
             try
             {
                 customer = new Customer(fullname, address);
+                customer.IsPriority = IsPriorityCheckBox.Checked;
                 return true;
             }
             catch (ArgumentException ex)

@@ -31,6 +31,11 @@ namespace ObjectOrientedPractics.View.Tabs
         private Order _currentOrder;
 
         /// <summary>
+        /// Текущий выбранный приоритетный заказ.
+        /// </summary>
+        private PriorityOrder _selectedPriorityOrder;
+
+        /// <summary>
         /// Создает экземпляр класса <see cref="OrdersTab"/>.
         /// </summary>
         public OrdersTab()
@@ -40,6 +45,14 @@ namespace ObjectOrientedPractics.View.Tabs
             Customers = new List<Customer>();
             StatusComboBox.DataSource = Enum.GetValues(typeof(OrderStatus));
             AddressControl.ReadOnly = true;
+            DeliveryTimeComboBox.Items.AddRange(new object[] {
+                "9:00 – 11:00",
+                "11:00 – 13:00",
+                "13:00 – 15:00",
+                "15:00 – 17:00",
+                "17:00 – 19:00",
+                "19:00 – 21:00"
+            });
         }
 
         /// <summary>
@@ -129,6 +142,18 @@ namespace ObjectOrientedPractics.View.Tabs
             OrderItemsListBox.Items.Clear();
             OrderItemsListBox.Items.AddRange(order.Items.ToArray());
             AmountValueLabel.Text = order.Amount.ToString("C2");
+
+            if (order is PriorityOrder priorityOrder)
+            {
+                _selectedPriorityOrder = priorityOrder;
+                PriorityOptionsTableLayoutPanel.Visible = true; // Показывает панель с ComboBox
+                DeliveryTimeComboBox.SelectedItem = priorityOrder.DeliveryTime;
+            }
+            else
+            {
+                _selectedPriorityOrder = null;
+                PriorityOptionsTableLayoutPanel.Visible = false;
+            }
         }
 
         /// <summary>
@@ -156,8 +181,16 @@ namespace ObjectOrientedPractics.View.Tabs
                 _currentOrder.Status = status;
                 if (OrdersDataGridView.SelectedRows.Count > 0)
                 {
-                    OrdersDataGridView.SelectedRows[0].Cells[2].Value = status;
+                    OrdersDataGridView.SelectedRows[0].Cells["StatusColumn"].Value = status;
                 }
+            }
+        }
+
+        private void DeliveryTimeComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (_selectedPriorityOrder != null && DeliveryTimeComboBox.SelectedItem is string time)
+            {
+                _selectedPriorityOrder.DeliveryTime = time;
             }
         }
     }
