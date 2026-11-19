@@ -39,9 +39,10 @@
             this.FullNameTextBox = new System.Windows.Forms.TextBox();
             this.MainTableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
             this.SelectedCustomerTableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
-            this.addressControl = new ObjectOrientedPractics.View.Controls.AddressControl();
             this.CustomersTableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
             this.ButtonsFlowLayoutPanel = new System.Windows.Forms.FlowLayoutPanel();
+            this.IsPriorityCheckBox = new System.Windows.Forms.CheckBox();
+            this.addressControl = new ObjectOrientedPractics.View.Controls.AddressControl();
             this.MainTableLayoutPanel.SuspendLayout();
             this.SelectedCustomerTableLayoutPanel.SuspendLayout();
             this.CustomersTableLayoutPanel.SuspendLayout();
@@ -157,10 +158,11 @@
             // 
             this.SelectedCustomerTableLayoutPanel.AutoSize = true;
             this.SelectedCustomerTableLayoutPanel.ColumnCount = 2;
-            this.SelectedCustomerTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 8.891752F));
+            this.SelectedCustomerTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 8.891751F));
             this.SelectedCustomerTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 91.10825F));
             this.SelectedCustomerTableLayoutPanel.Controls.Add(this.IdTextBox, 0, 1);
             this.SelectedCustomerTableLayoutPanel.Controls.Add(this.FullNameLabel, 0, 2);
+            this.SelectedCustomerTableLayoutPanel.Controls.Add(this.IsPriorityCheckBox, 1, 3);
             this.SelectedCustomerTableLayoutPanel.Controls.Add(this.FullNameTextBox, 1, 2);
             this.SelectedCustomerTableLayoutPanel.Controls.Add(this.addressControl, 1, 3);
             this.SelectedCustomerTableLayoutPanel.Controls.Add(this.IdLabel, 1, 0);
@@ -174,18 +176,9 @@
             this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
             this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
             this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
             this.SelectedCustomerTableLayoutPanel.Size = new System.Drawing.Size(776, 637);
             this.SelectedCustomerTableLayoutPanel.TabIndex = 1;
-            // 
-            // addressControl
-            // 
-            this.addressControl.Address = null;
-            this.SelectedCustomerTableLayoutPanel.SetColumnSpan(this.addressControl, 2);
-            this.addressControl.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.addressControl.Location = new System.Drawing.Point(3, 71);
-            this.addressControl.Name = "addressControl";
-            this.addressControl.Size = new System.Drawing.Size(770, 563);
-            this.addressControl.TabIndex = 11;
             // 
             // CustomersTableLayoutPanel
             // 
@@ -215,6 +208,28 @@
             this.ButtonsFlowLayoutPanel.Name = "ButtonsFlowLayoutPanel";
             this.ButtonsFlowLayoutPanel.Size = new System.Drawing.Size(509, 44);
             this.ButtonsFlowLayoutPanel.TabIndex = 1;
+            // 
+            // IsPriorityCheckBox
+            // 
+            this.IsPriorityCheckBox.AutoSize = true;
+            this.IsPriorityCheckBox.Location = new System.Drawing.Point(71, 71);
+            this.IsPriorityCheckBox.Name = "IsPriorityCheckBox";
+            this.IsPriorityCheckBox.Size = new System.Drawing.Size(68, 17);
+            this.IsPriorityCheckBox.TabIndex = 8;
+            this.IsPriorityCheckBox.Text = "Is Priority";
+            this.IsPriorityCheckBox.UseVisualStyleBackColor = true;
+            this.IsPriorityCheckBox.CheckedChanged += new System.EventHandler(this.IsPriorityCheckBox_CheckedChanged);
+            // 
+            // addressControl
+            // 
+            this.addressControl.Address = null;
+            this.SelectedCustomerTableLayoutPanel.SetColumnSpan(this.addressControl, 2);
+            this.addressControl.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.addressControl.Location = new System.Drawing.Point(3, 94);
+            this.addressControl.Name = "addressControl";
+            this.addressControl.ReadOnly = false;
+            this.addressControl.Size = new System.Drawing.Size(770, 540);
+            this.addressControl.TabIndex = 11;
             // 
             // CustomersTab
             // 
@@ -246,10 +261,11 @@
         private System.Windows.Forms.Button RemoveButton;
         private System.Windows.Forms.TextBox IdTextBox;
         private System.Windows.Forms.TextBox FullNameTextBox;
-        private Controls.AddressControl addressControl;
         private System.Windows.Forms.TableLayoutPanel MainTableLayoutPanel;
         private System.Windows.Forms.TableLayoutPanel CustomersTableLayoutPanel;
         private System.Windows.Forms.FlowLayoutPanel ButtonsFlowLayoutPanel;
         private System.Windows.Forms.TableLayoutPanel SelectedCustomerTableLayoutPanel;
+        private System.Windows.Forms.CheckBox IsPriorityCheckBox;
+        private Controls.AddressControl addressControl;
     }
 }

@@ -16,11 +16,15 @@ namespace ObjectOrientedPractics.View.Tabs
         /// <summary>
         /// Возвращает и задаёт список товаров.
         /// </summary>
+        [Browsable(false)]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public List<Item> Items { get; set; }
 
         /// <summary>
         /// Возвращает и задаёт список покупателей.
         /// </summary>
+        [Browsable(false)]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public List<Customer> Customers { get; set; }
 
         /// <summary>
@@ -142,21 +146,21 @@ namespace ObjectOrientedPractics.View.Tabs
         /// </summary>
         private void CreateOrderButton_Click(object sender, EventArgs e)
         {
-            if (_currentCustomer == null)
-            {
-                MessageBox.Show("Сначала выберите покупателя!", "Ошибка");
-                return;
-            }
-
-            if (_currentCustomer.Cart.Items.Count == 0)
-            {
-                MessageBox.Show("Корзина пуста!", "Ошибка");
-                return;
-            }
+            if (_currentCustomer == null || _currentCustomer.Cart.Items.Count == 0) return;
 
             List<Item> orderItems = new List<Item>(_currentCustomer.Cart.Items);
 
-            Order newOrder = new Order(orderItems, _currentCustomer.Address);
+            Order newOrder;
+
+            if (_currentCustomer.IsPriority)
+            {
+                // Кладём тип PriorityOrder в Order
+                newOrder = new PriorityOrder(orderItems, _currentCustomer.Address, DateTime.Today.AddDays(1), "9:00 – 11:00");
+            }
+            else
+            {
+                newOrder = new Order(orderItems, _currentCustomer.Address);
+            }
 
             _currentCustomer.Orders.Add(newOrder);
             _currentCustomer.Cart.Items.Clear();

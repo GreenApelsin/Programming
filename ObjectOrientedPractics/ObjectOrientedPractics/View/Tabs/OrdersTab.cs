@@ -16,6 +16,8 @@ namespace ObjectOrientedPractics.View.Tabs
         /// <summary>
         /// Возвращает и задаёт список покупателей.
         /// </summary>
+        [Browsable(false)]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public List<Customer> Customers { get; set; }
 
         /// <summary>

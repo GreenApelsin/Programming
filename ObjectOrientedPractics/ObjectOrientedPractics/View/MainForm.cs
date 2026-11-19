@@ -26,6 +26,7 @@ namespace ObjectOrientedPractics
             CartsTabControl.Items = _store.Items;
             CartsTabControl.Customers = _store.Customers;
             ordersTab1.Customers = _store.Customers;
+            priorityOrdersTab1.Items = _store.Items;
         }
 
 

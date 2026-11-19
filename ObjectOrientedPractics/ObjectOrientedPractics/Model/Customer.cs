@@ -43,6 +43,11 @@ namespace ObjectOrientedPractics.Model
         private List<Order> _orders;
 
         /// <summary>
+        /// Возвращает и задаёт значение, является ли покупатель приоритетным.
+        /// </summary>
+        public bool IsPriority { get; set; }
+
+        /// <summary>
         /// Возвращает и задаёт корзину покупателя.
         /// </summary>
         public Cart Cart 
@@ -90,7 +95,6 @@ namespace ObjectOrientedPractics.Model
                 if (value == null)
                     throw new ArgumentNullException(nameof(Address));
 
-                // Часть создаётся внутри целого: внешний объект покупателем не используется.
                 _address = new Address(
                     value.Index, value.Country, value.City,
                     value.Street, value.Building, value.Apartment);

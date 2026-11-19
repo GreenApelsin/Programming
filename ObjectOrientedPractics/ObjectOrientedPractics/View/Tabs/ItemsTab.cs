@@ -175,6 +175,8 @@ namespace ObjectOrientedPractics.View.Tabs
         /// <summary>
         /// Возвращает и задаёт список товаров, отображаемый на вкладке.
         /// </summary>
+        [Browsable(false)]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public List<Item> Items
         {
             get { return _items; }

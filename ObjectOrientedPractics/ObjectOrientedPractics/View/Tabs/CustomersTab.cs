@@ -39,6 +39,7 @@ namespace ObjectOrientedPractics.View.Tabs
             _currentCustomer = null;
             IdTextBox.Text = "";
             FullNameTextBox.Text = "";
+            IsPriorityCheckBox.Checked = false;
             addressControl.Address = new Address(); // Сбрасываем адрес на пустой
             ResetFieldColors();
         }
@@ -53,7 +54,7 @@ namespace ObjectOrientedPractics.View.Tabs
             _currentCustomer = customer;
             IdTextBox.Text = customer.Id.ToString();
             FullNameTextBox.Text = customer.Fullname;
-
+            IsPriorityCheckBox.Checked = customer.IsPriority;
             addressControl.Address = customer.Address;
 
             ResetFieldColors();
@@ -80,7 +81,6 @@ namespace ObjectOrientedPractics.View.Tabs
 
             string fullname = FullNameTextBox.Text.Trim();
 
-            // Берем адрес: если внутри AddressControl есть ошибки, вернёт null.
             Address address = addressControl.Address;
             if (address == null)
             {
@@ -112,6 +112,8 @@ namespace ObjectOrientedPractics.View.Tabs
                 _customers.Add(newCustomer);
                 CustomersListBox.Items.Add(newCustomer);
                 CustomersListBox.SelectedItem = newCustomer;
+                ClearFields();
+                CustomersListBox.SelectedIndex = -1;
             }
         }
 
@@ -146,6 +148,8 @@ namespace ObjectOrientedPractics.View.Tabs
         /// <summary>
         /// Возвращает и задаёт список покупателей, отображаемый на вкладке.
         /// </summary>
+        [Browsable(false)]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public List<Customer> Customers
         {
             get { return _customers; }
@@ -155,6 +159,17 @@ namespace ObjectOrientedPractics.View.Tabs
                 CustomersListBox.Items.Clear();
                 CustomersListBox.Items.AddRange(_customers.ToArray());
                 ClearFields();
+            }
+        }
+
+        /// <summary>
+        /// Записывает текущее состояние флажка.
+        /// </summary>
+        private void IsPriorityCheckBox_CheckedChanged(object sender, EventArgs e)
+        {
+            if (_currentCustomer != null)
+            {
+                _currentCustomer.IsPriority = IsPriorityCheckBox.Checked;
             }
         }
     }

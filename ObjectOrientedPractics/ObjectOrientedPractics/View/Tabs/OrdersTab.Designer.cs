@@ -185,6 +185,7 @@
             this.AddressControl.Dock = System.Windows.Forms.DockStyle.Top;
             this.AddressControl.Location = new System.Drawing.Point(3, 76);
             this.AddressControl.Name = "AddressControl";
+            this.AddressControl.ReadOnly = false;
             this.AddressControl.Size = new System.Drawing.Size(453, 134);
             this.AddressControl.TabIndex = 7;
             // 
