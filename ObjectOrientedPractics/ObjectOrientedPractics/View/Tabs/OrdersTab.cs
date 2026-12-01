@@ -181,7 +181,7 @@ namespace ObjectOrientedPractics.View.Tabs
                 _currentOrder.Status = status;
                 if (OrdersDataGridView.SelectedRows.Count > 0)
                 {
-                    OrdersDataGridView.SelectedRows[0].Cells["StatusColumn"].Value = status;
+                    OrdersDataGridView.SelectedRows[0].Cells[2].Value = status;
                 }
             }
         }
