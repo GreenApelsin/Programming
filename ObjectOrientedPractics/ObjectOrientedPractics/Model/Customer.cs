@@ -1,9 +1,11 @@
-﻿using System;
+﻿using ObjectOrientedPractics.Model.Discounts;
+using ObjectOrientedPractics.Model.Orders;
+using ObjectOrientedPractics.Services;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using ObjectOrientedPractics.Services;
 
 namespace ObjectOrientedPractics.Model
 {
@@ -41,6 +43,11 @@ namespace ObjectOrientedPractics.Model
         /// Список заказов покупателя.
         /// </summary>
         private List<Order> _orders;
+
+        /// <summary>
+        /// Список скидок покупателя.
+        /// </summary>
+        private List<IDiscount> _discounts;
 
         /// <summary>
         /// Возвращает и задаёт значение, является ли покупатель приоритетным.
@@ -102,6 +109,15 @@ namespace ObjectOrientedPractics.Model
         }
 
         /// <summary>
+        /// Возвращает и задаёт список скидок покупателя.
+        /// </summary>
+        public List<IDiscount> Discounts
+        {
+            get { return _discounts; }
+            set { _discounts = value; }
+        }
+
+        /// <summary>
         /// Создаёт экземпляр класса <see cref="Customer"/>.
         /// </summary>
         /// <param name="fullname">Полное имя покупателя.</param>
@@ -113,6 +129,8 @@ namespace ObjectOrientedPractics.Model
             _id = ++_idCounter;
             _cart = new Cart();
             _orders = new List<Order>();
+            _discounts = new List<IDiscount>();
+            _discounts.Add(new PointsDiscount());
         }
 
         /// <summary>

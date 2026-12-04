@@ -9,7 +9,7 @@ namespace ObjectOrientedPractics.Model.Discounts
     /// <summary>
     /// Хранит информацию о скидке накопительных баллов.
     /// </summary>
-    public class PointsDiscount
+    public class PointsDiscount: IDiscount
     {
         /// <summary>
         /// Количество накопленных баллов.

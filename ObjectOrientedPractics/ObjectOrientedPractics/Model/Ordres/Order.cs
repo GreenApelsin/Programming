@@ -3,9 +3,10 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using ObjectOrientedPractics.Model.Enums;
 
 
-namespace ObjectOrientedPractics.Model
+namespace ObjectOrientedPractics.Model.Orders
 {
     /// <summary>
     /// Хранит данные о заказе.
@@ -36,6 +37,11 @@ namespace ObjectOrientedPractics.Model
         /// Адрес доставки заказа.
         /// </summary>
         private Address _address;
+
+        /// <summary>
+        /// Возвращает и задаёт размер примененной скидки.
+        /// </summary>
+        public double DiscountAmount { get; set; }
 
         /// <summary>
         /// Возвращает уникальный номер (id) заказа.
@@ -107,6 +113,20 @@ namespace ObjectOrientedPractics.Model
                 {
                     total += item.Cost;
                 }
+                return total;
+            }
+        }
+
+        /// <summary>
+        /// Возвращает конечную стоимость заказа с учетом скидки.
+        /// </summary>
+        public double Total
+        {
+            get
+            {
+                double total = Amount - DiscountAmount;
+                // На всякий случай защищаемся, чтобы итоговая сумма не ушла в минус
+                if (total < 0) return 0;
                 return total;
             }
         }

@@ -3,13 +3,14 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using ObjectOrientedPractics.Model.Enums;
 
 namespace ObjectOrientedPractics.Model.Discounts
 {
     /// <summary>
     /// Хранит информацию о процентной скидке на конкретную категорию товаров.
     /// </summary>
-    public class PercentDiscount
+    public class PercentDiscount: IDiscount
     {
         /// <summary>
         /// Текущий процент скидки (от 1 до 10).
