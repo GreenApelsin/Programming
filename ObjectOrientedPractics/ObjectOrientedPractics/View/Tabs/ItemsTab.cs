@@ -230,8 +230,7 @@ namespace ObjectOrientedPractics.View.Tabs
             else
             {
                 filtered = DataTools.Filter(
-                    _items,
-                    item => item.Name.Contains(FindTextBox.Text));
+                    _items, item => item.Name.Contains(FindTextBox.Text));
             }
 
             List<Item> sorted;
