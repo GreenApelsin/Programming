@@ -11,7 +11,7 @@ namespace ObjectOrientedPractics.Model
     /// <summary>
     /// Хранит данные о товарах.
     /// </summary>
-    public class Item
+    public class Item : ICloneable, IEquatable<Item>, IComparable<Item>
     {
         /// <summary>
         /// Счётчик уникальных номеров(id) товаров.
@@ -117,5 +117,51 @@ namespace ObjectOrientedPractics.Model
             return $"{Id} - {Name}";
         }
 
+        /// <summary>
+        /// Создаёт копию товара. Id у копии будет новый.
+        /// </summary>
+        /// <returns>Копия товара.</returns>
+        public object Clone()
+        {
+            return new Item(Name, Info, Cost, Category);
+        }
+
+        /// <summary>
+        /// Сравнивает два товара по Id.
+        /// </summary>
+        /// <param name="other">Товар для сравнения.</param>
+        /// <returns>
+        /// true - если Id совпадают, иначе false.
+        /// </returns>
+        public bool Equals(Item other)
+        {
+            if (other is null) return false;
+            return Id == other.Id;
+        }
+
+        /// <inheritdoc />
+        public override bool Equals(object obj)
+        {
+            return Equals(obj as Item);
+        }
+
+        /// <summary>
+        /// Сравнивает товары по стоимости.
+        /// </summary>
+        /// <param name="other">Товар для сравнения.</param>
+        /// <returns>
+        /// 1 — если текущий товар дороже, -1 - если дешевле, 0 - если равны.
+        /// </returns>
+        public int CompareTo(Item other)
+        {
+            if (other is null) return 1;
+            return Cost.CompareTo(other.Cost);
+        }
+
+        /// <inheritdoc />
+        public override int GetHashCode()
+        {
+            return Id.GetHashCode();
+        }
     }
 }

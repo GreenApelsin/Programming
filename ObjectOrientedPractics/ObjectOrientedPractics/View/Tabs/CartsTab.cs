@@ -63,6 +63,10 @@ namespace ObjectOrientedPractics.View.Tabs
             CustomerComboBox.SelectedIndex = -1;
             CartListBox.Items.Clear();
             AmountValueLabel.Text = "0,00";
+
+            DiscountsCheckedListBox.Items.Clear();
+            DiscountAmountLabel.Text = "0,00";
+            TotalLabel.Text = "0,00";
         }
 
         /// <summary>
@@ -91,11 +95,13 @@ namespace ObjectOrientedPractics.View.Tabs
             {
                 _currentCustomer = customer;
                 UpdateCartDisplay();
+                UpdateDiscounts();
             }
             else
             {
                 _currentCustomer = null;
                 UpdateCartDisplay();
+                UpdateDiscounts();
             }
         }
 
@@ -114,6 +120,7 @@ namespace ObjectOrientedPractics.View.Tabs
             {
                 _currentCustomer.Cart.Items.Add(selectedItem);
                 UpdateCartDisplay();
+                UpdateTotals();
             }
         }
 
@@ -128,6 +135,7 @@ namespace ObjectOrientedPractics.View.Tabs
             {
                 _currentCustomer.Cart.Items.Remove(selectedItem);
                 UpdateCartDisplay();
+                UpdateTotals();
             }
         }
 
@@ -150,9 +158,18 @@ namespace ObjectOrientedPractics.View.Tabs
             if (_currentCustomer == null || _currentCustomer.Cart.Items.Count == 0) return;
 
             List<Item> orderItems = new List<Item>(_currentCustomer.Cart.Items);
+            double totalDiscount = 0;
+
+            for (int i = 0; i < DiscountsCheckedListBox.Items.Count; i++)
+            {
+                if (DiscountsCheckedListBox.GetItemChecked(i))
+                {
+                    IDiscount discount = _currentCustomer.Discounts[i];
+                    totalDiscount += discount.Apply(orderItems);
+                }
+            }
 
             Order newOrder;
-
             if (_currentCustomer.IsPriority)
             {
                 // Кладём тип PriorityOrder в Order
@@ -163,9 +180,73 @@ namespace ObjectOrientedPractics.View.Tabs
                 newOrder = new Order(orderItems, _currentCustomer.Address);
             }
 
+            newOrder.DiscountAmount = totalDiscount;
             _currentCustomer.Orders.Add(newOrder);
+
+            foreach (var discount in _currentCustomer.Discounts)
+            {
+                discount.Update(orderItems);
+            }
+
             _currentCustomer.Cart.Items.Clear();
             UpdateCartDisplay();
+            UpdateDiscounts();
+        }
+
+        /// <summary>
+        /// Обновляет список скидок в CheckedListBox.
+        /// </summary>
+        private void UpdateDiscounts()
+        {
+            DiscountsCheckedListBox.Items.Clear();
+            if (_currentCustomer != null)
+            {
+                foreach (var discount in _currentCustomer.Discounts)
+                {
+                    DiscountsCheckedListBox.Items.Add(discount.Info);
+                }
+                for (int i = 0; i < DiscountsCheckedListBox.Items.Count; i++)
+                {
+                    DiscountsCheckedListBox.SetItemChecked(i, true);
+                }
+            }
+            UpdateTotals();
+        }
+
+        /// <summary>
+        /// Пересчитывает скидку и итоговую сумму.
+        /// </summary>
+        private void UpdateTotals()
+        {
+            if (_currentCustomer == null) return;
+
+            double cartAmount = _currentCustomer.Cart.Amount;
+            double totalDiscount = 0;
+
+            // Проходим по всем скидкам. Если галочка стоит - рассчитываем скидку.
+            for (int i = 0; i < DiscountsCheckedListBox.Items.Count; i++)
+            {
+                if (DiscountsCheckedListBox.GetItemChecked(i))
+                {
+                    IDiscount discount = _currentCustomer.Discounts[i];
+                    totalDiscount += discount.Calculate(_currentCustomer.Cart.Items);
+                }
+            }
+            if (totalDiscount > cartAmount)
+            {
+                totalDiscount = cartAmount;
+            }
+
+            double total = cartAmount - totalDiscount;
+
+            DiscountAmountLabel.Text = totalDiscount.ToString("C2");
+            TotalLabel.Text = total.ToString("C2");
+        }
+
+        private void DiscountsCheckedListBox_ItemCheck(object sender, ItemCheckEventArgs e)
+        {
+            // Откладываем пересчет, так как галочка меняет состояние после события
+            this.BeginInvoke((MethodInvoker)delegate { UpdateTotals(); });
         }
     }
 }

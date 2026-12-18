@@ -90,7 +90,8 @@ namespace ObjectOrientedPractics.View.Tabs
                     order.Status,
                     GetCustomerName(order),
                     address,
-                    order.Amount.ToString("C2")
+                    order.Amount.ToString("C2"),
+                    order.Total.ToString("C2")
                 );
             }
 
@@ -188,6 +189,9 @@ namespace ObjectOrientedPractics.View.Tabs
             }
         }
 
+        /// <summary>
+        /// Устанавливает время доставки для текущго приоритетного заказа.
+        /// </summary>
         private void DeliveryTimeComboBox_SelectedIndexChanged(object sender, EventArgs e)
         {
             if (_selectedPriorityOrder != null && DeliveryTimeComboBox.SelectedItem is string time)

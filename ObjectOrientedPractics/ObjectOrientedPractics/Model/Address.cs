@@ -10,7 +10,7 @@ namespace ObjectOrientedPractics.Model
     /// <summary>
     /// Хранит данные об адресах доставки покупателей.
     /// </summary>
-    public class Address
+    public class Address : ICloneable, IEquatable<Address>
     {
         /// <summary>
         /// Почтовый индекс.
@@ -155,6 +155,39 @@ namespace ObjectOrientedPractics.Model
             Street = street;
             Building = building;
             Apartment = apartment;
+        }
+
+        /// <summary>
+        /// Создаёт глубокую копию адреса.
+        /// </summary>
+        /// <returns>Копия адреса.</returns>
+        public object Clone()
+        {
+            return new Address(Index, Country, City, Street, Building, Apartment);
+        }
+
+        /// <summary>
+        /// Сравнивает два адреса по всем полям.
+        /// </summary>
+        /// <param name="other">Адрес для сравнения.</param>
+        /// <returns>
+        /// true — если все поля совпадают, иначе false.
+        /// </returns>
+        public bool Equals(Address other)
+        {
+            if (other is null) return false;
+            return Index == other.Index &&
+                   Country == other.Country &&
+                   City == other.City &&
+                   Street == other.Street &&
+                   Building == other.Building &&
+                   Apartment == other.Apartment;
+        }
+
+        /// <inheritdoc />
+        public override bool Equals(object obj)
+        {
+            return Equals(obj as Address);
         }
     }
 }

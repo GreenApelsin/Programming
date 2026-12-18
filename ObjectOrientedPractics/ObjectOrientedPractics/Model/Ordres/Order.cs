@@ -11,7 +11,7 @@ namespace ObjectOrientedPractics.Model.Orders
     /// <summary>
     /// Хранит данные о заказе.
     /// </summary>
-    public class Order
+    public class Order : IEquatable<Order>
     {
         /// <summary>
         /// Счётчик уникальных номеров (id) заказов.
@@ -125,7 +125,6 @@ namespace ObjectOrientedPractics.Model.Orders
             get
             {
                 double total = Amount - DiscountAmount;
-                // На всякий случай защищаемся, чтобы итоговая сумма не ушла в минус
                 if (total < 0) return 0;
                 return total;
             }
@@ -143,6 +142,31 @@ namespace ObjectOrientedPractics.Model.Orders
             Status = OrderStatus.New;
             _id = ++_idCounter;
             _dateCreated = DateTime.Now;
+        }
+
+        /// <summary>
+        /// Сравнивает два заказа по Id.
+        /// </summary>
+        /// <param name="other">Заказ для сравнения.</param>
+        /// <returns>
+        /// true - если Id совпадают, иначе false.
+        /// </returns>
+        public bool Equals(Order other)
+        {
+            if (other is null) return false;
+            return Id == other.Id;
+        }
+
+        /// <inheritdoc />
+        public override bool Equals(object obj)
+        {
+            return Equals(obj as Order);
+        }
+
+        /// <inheritdoc />
+        public override int GetHashCode()
+        {
+            return Id.GetHashCode();
         }
     }
 }

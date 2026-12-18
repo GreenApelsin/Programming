@@ -39,12 +39,18 @@
             this.FullNameTextBox = new System.Windows.Forms.TextBox();
             this.MainTableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
             this.SelectedCustomerTableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
+            this.IsPriorityCheckBox = new System.Windows.Forms.CheckBox();
+            this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
+            this.DiscountsListBox = new System.Windows.Forms.ListBox();
+            this.AddDiscountButton = new System.Windows.Forms.Button();
+            this.RemoveDiscountButton = new System.Windows.Forms.Button();
+            this.DiscountsLabel = new System.Windows.Forms.Label();
             this.CustomersTableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
             this.ButtonsFlowLayoutPanel = new System.Windows.Forms.FlowLayoutPanel();
-            this.IsPriorityCheckBox = new System.Windows.Forms.CheckBox();
             this.addressControl = new ObjectOrientedPractics.View.Controls.AddressControl();
             this.MainTableLayoutPanel.SuspendLayout();
             this.SelectedCustomerTableLayoutPanel.SuspendLayout();
+            this.tableLayoutPanel1.SuspendLayout();
             this.CustomersTableLayoutPanel.SuspendLayout();
             this.ButtonsFlowLayoutPanel.SuspendLayout();
             this.SuspendLayout();
@@ -65,7 +71,7 @@
             this.SelectedCustomerLabel.AutoSize = true;
             this.SelectedCustomerTableLayoutPanel.SetColumnSpan(this.SelectedCustomerLabel, 2);
             this.SelectedCustomerLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.SelectedCustomerLabel.Location = new System.Drawing.Point(3, 0);
+            this.SelectedCustomerLabel.Location = new System.Drawing.Point(3, 2);
             this.SelectedCustomerLabel.Name = "SelectedCustomerLabel";
             this.SelectedCustomerLabel.Size = new System.Drawing.Size(136, 16);
             this.SelectedCustomerLabel.TabIndex = 1;
@@ -75,7 +81,7 @@
             // 
             this.IdLabel.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.IdLabel.AutoSize = true;
-            this.IdLabel.Location = new System.Drawing.Point(3, 22);
+            this.IdLabel.Location = new System.Drawing.Point(3, 26);
             this.IdLabel.Name = "IdLabel";
             this.IdLabel.Size = new System.Drawing.Size(21, 13);
             this.IdLabel.TabIndex = 2;
@@ -85,7 +91,7 @@
             // 
             this.FullNameLabel.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.FullNameLabel.AutoSize = true;
-            this.FullNameLabel.Location = new System.Drawing.Point(3, 48);
+            this.FullNameLabel.Location = new System.Drawing.Point(3, 54);
             this.FullNameLabel.Name = "FullNameLabel";
             this.FullNameLabel.Size = new System.Drawing.Size(57, 13);
             this.FullNameLabel.TabIndex = 3;
@@ -124,7 +130,7 @@
             // IdTextBox
             // 
             this.IdTextBox.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.IdTextBox.Location = new System.Drawing.Point(71, 19);
+            this.IdTextBox.Location = new System.Drawing.Point(75, 23);
             this.IdTextBox.Name = "IdTextBox";
             this.IdTextBox.ReadOnly = true;
             this.IdTextBox.Size = new System.Drawing.Size(110, 20);
@@ -133,9 +139,9 @@
             // FullNameTextBox
             // 
             this.FullNameTextBox.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
-            this.FullNameTextBox.Location = new System.Drawing.Point(71, 45);
+            this.FullNameTextBox.Location = new System.Drawing.Point(75, 50);
             this.FullNameTextBox.Name = "FullNameTextBox";
-            this.FullNameTextBox.Size = new System.Drawing.Size(702, 20);
+            this.FullNameTextBox.Size = new System.Drawing.Size(698, 20);
             this.FullNameTextBox.TabIndex = 9;
             // 
             // MainTableLayoutPanel
@@ -158,8 +164,8 @@
             // 
             this.SelectedCustomerTableLayoutPanel.AutoSize = true;
             this.SelectedCustomerTableLayoutPanel.ColumnCount = 2;
-            this.SelectedCustomerTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 8.891751F));
-            this.SelectedCustomerTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 91.10825F));
+            this.SelectedCustomerTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 9.407216F));
+            this.SelectedCustomerTableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 90.59278F));
             this.SelectedCustomerTableLayoutPanel.Controls.Add(this.IdTextBox, 0, 1);
             this.SelectedCustomerTableLayoutPanel.Controls.Add(this.FullNameLabel, 0, 2);
             this.SelectedCustomerTableLayoutPanel.Controls.Add(this.IsPriorityCheckBox, 1, 3);
@@ -167,18 +173,89 @@
             this.SelectedCustomerTableLayoutPanel.Controls.Add(this.addressControl, 1, 3);
             this.SelectedCustomerTableLayoutPanel.Controls.Add(this.IdLabel, 1, 0);
             this.SelectedCustomerTableLayoutPanel.Controls.Add(this.SelectedCustomerLabel, 0, 0);
+            this.SelectedCustomerTableLayoutPanel.Controls.Add(this.tableLayoutPanel1, 1, 6);
+            this.SelectedCustomerTableLayoutPanel.Controls.Add(this.DiscountsLabel, 1, 5);
             this.SelectedCustomerTableLayoutPanel.Dock = System.Windows.Forms.DockStyle.Fill;
             this.SelectedCustomerTableLayoutPanel.Location = new System.Drawing.Point(530, 9);
             this.SelectedCustomerTableLayoutPanel.Name = "SelectedCustomerTableLayoutPanel";
-            this.SelectedCustomerTableLayoutPanel.RowCount = 5;
-            this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.SelectedCustomerTableLayoutPanel.RowCount = 7;
             this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 26F));
+            this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 29F));
+            this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 47F));
+            this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 145F));
+            this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 7.297297F));
+            this.SelectedCustomerTableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 92.70271F));
             this.SelectedCustomerTableLayoutPanel.Size = new System.Drawing.Size(776, 637);
             this.SelectedCustomerTableLayoutPanel.TabIndex = 1;
+            // 
+            // IsPriorityCheckBox
+            // 
+            this.IsPriorityCheckBox.AutoSize = true;
+            this.IsPriorityCheckBox.Location = new System.Drawing.Point(75, 78);
+            this.IsPriorityCheckBox.Name = "IsPriorityCheckBox";
+            this.IsPriorityCheckBox.Size = new System.Drawing.Size(68, 17);
+            this.IsPriorityCheckBox.TabIndex = 8;
+            this.IsPriorityCheckBox.Text = "Is Priority";
+            this.IsPriorityCheckBox.UseVisualStyleBackColor = true;
+            this.IsPriorityCheckBox.CheckedChanged += new System.EventHandler(this.IsPriorityCheckBox_CheckedChanged);
+            // 
+            // tableLayoutPanel1
+            // 
+            this.tableLayoutPanel1.ColumnCount = 3;
+            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 84.19689F));
+            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 15.80311F));
+            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 194F));
+            this.tableLayoutPanel1.Controls.Add(this.DiscountsListBox, 0, 0);
+            this.tableLayoutPanel1.Controls.Add(this.AddDiscountButton, 1, 0);
+            this.tableLayoutPanel1.Controls.Add(this.RemoveDiscountButton, 2, 0);
+            this.tableLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tableLayoutPanel1.Location = new System.Drawing.Point(75, 296);
+            this.tableLayoutPanel1.Name = "tableLayoutPanel1";
+            this.tableLayoutPanel1.RowCount = 2;
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 37.86982F));
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 62.13018F));
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(698, 338);
+            this.tableLayoutPanel1.TabIndex = 14;
+            // 
+            // DiscountsListBox
+            // 
+            this.DiscountsListBox.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.DiscountsListBox.FormattingEnabled = true;
+            this.DiscountsListBox.Location = new System.Drawing.Point(3, 3);
+            this.DiscountsListBox.Name = "DiscountsListBox";
+            this.DiscountsListBox.Size = new System.Drawing.Size(418, 122);
+            this.DiscountsListBox.TabIndex = 1;
+            // 
+            // AddDiscountButton
+            // 
+            this.AddDiscountButton.Location = new System.Drawing.Point(427, 3);
+            this.AddDiscountButton.Name = "AddDiscountButton";
+            this.AddDiscountButton.Size = new System.Drawing.Size(67, 38);
+            this.AddDiscountButton.TabIndex = 0;
+            this.AddDiscountButton.Text = "Add";
+            this.AddDiscountButton.UseVisualStyleBackColor = true;
+            this.AddDiscountButton.Click += new System.EventHandler(this.AddDiscountButton_Click);
+            // 
+            // RemoveDiscountButton
+            // 
+            this.RemoveDiscountButton.Location = new System.Drawing.Point(506, 3);
+            this.RemoveDiscountButton.Name = "RemoveDiscountButton";
+            this.RemoveDiscountButton.Size = new System.Drawing.Size(67, 38);
+            this.RemoveDiscountButton.TabIndex = 2;
+            this.RemoveDiscountButton.Text = "Remove";
+            this.RemoveDiscountButton.UseVisualStyleBackColor = true;
+            this.RemoveDiscountButton.Click += new System.EventHandler(this.RemoveDiscountButton_Click);
+            // 
+            // DiscountsLabel
+            // 
+            this.DiscountsLabel.AutoSize = true;
+            this.DiscountsLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.DiscountsLabel.Location = new System.Drawing.Point(75, 267);
+            this.DiscountsLabel.Name = "DiscountsLabel";
+            this.DiscountsLabel.Size = new System.Drawing.Size(70, 15);
+            this.DiscountsLabel.TabIndex = 13;
+            this.DiscountsLabel.Text = "Discounts";
             // 
             // CustomersTableLayoutPanel
             // 
@@ -209,26 +286,14 @@
             this.ButtonsFlowLayoutPanel.Size = new System.Drawing.Size(509, 44);
             this.ButtonsFlowLayoutPanel.TabIndex = 1;
             // 
-            // IsPriorityCheckBox
-            // 
-            this.IsPriorityCheckBox.AutoSize = true;
-            this.IsPriorityCheckBox.Location = new System.Drawing.Point(71, 71);
-            this.IsPriorityCheckBox.Name = "IsPriorityCheckBox";
-            this.IsPriorityCheckBox.Size = new System.Drawing.Size(68, 17);
-            this.IsPriorityCheckBox.TabIndex = 8;
-            this.IsPriorityCheckBox.Text = "Is Priority";
-            this.IsPriorityCheckBox.UseVisualStyleBackColor = true;
-            this.IsPriorityCheckBox.CheckedChanged += new System.EventHandler(this.IsPriorityCheckBox_CheckedChanged);
-            // 
             // addressControl
             // 
-            this.addressControl.Address = null;
             this.SelectedCustomerTableLayoutPanel.SetColumnSpan(this.addressControl, 2);
             this.addressControl.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.addressControl.Location = new System.Drawing.Point(3, 94);
+            this.addressControl.Location = new System.Drawing.Point(3, 125);
             this.addressControl.Name = "addressControl";
             this.addressControl.ReadOnly = false;
-            this.addressControl.Size = new System.Drawing.Size(770, 540);
+            this.addressControl.Size = new System.Drawing.Size(770, 139);
             this.addressControl.TabIndex = 11;
             // 
             // CustomersTab
@@ -243,6 +308,7 @@
             this.MainTableLayoutPanel.PerformLayout();
             this.SelectedCustomerTableLayoutPanel.ResumeLayout(false);
             this.SelectedCustomerTableLayoutPanel.PerformLayout();
+            this.tableLayoutPanel1.ResumeLayout(false);
             this.CustomersTableLayoutPanel.ResumeLayout(false);
             this.CustomersTableLayoutPanel.PerformLayout();
             this.ButtonsFlowLayoutPanel.ResumeLayout(false);
@@ -267,5 +333,10 @@
         private System.Windows.Forms.TableLayoutPanel SelectedCustomerTableLayoutPanel;
         private System.Windows.Forms.CheckBox IsPriorityCheckBox;
         private Controls.AddressControl addressControl;
+        private System.Windows.Forms.Label DiscountsLabel;
+        private System.Windows.Forms.TableLayoutPanel tableLayoutPanel1;
+        private System.Windows.Forms.ListBox DiscountsListBox;
+        private System.Windows.Forms.Button AddDiscountButton;
+        private System.Windows.Forms.Button RemoveDiscountButton;
     }
 }

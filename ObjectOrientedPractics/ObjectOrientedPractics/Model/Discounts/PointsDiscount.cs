@@ -9,7 +9,8 @@ namespace ObjectOrientedPractics.Model.Discounts
     /// <summary>
     /// Хранит информацию о скидке накопительных баллов.
     /// </summary>
-    public class PointsDiscount: IDiscount
+    public class PointsDiscount: IDiscount, IComparable<PointsDiscount>
+
     {
         /// <summary>
         /// Количество накопленных баллов.
@@ -99,6 +100,19 @@ namespace ObjectOrientedPractics.Model.Discounts
             // 10% от стоимости, округленные в большую сторону
             int newPoints = (int)Math.Ceiling(totalCost * 0.1);
             _points += newPoints;
+        }
+
+        /// <summary>
+        /// Сравнивает скидки по количеству баллов.
+        /// </summary>
+        /// <param name="other">Скидка для сравнения.</param>
+        /// <returns>
+        /// 1 - если баллов больше, -1 - если меньше, 0 - если равны.
+        /// </returns>
+        public int CompareTo(PointsDiscount other)
+        {
+            if (other is null) return 1;
+            return Points.CompareTo(other.Points);
         }
     }
 }
