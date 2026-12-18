@@ -1,4 +1,6 @@
 ﻿using ObjectOrientedPractics.Model;
+using ObjectOrientedPractics.Model.Enums;
+using ObjectOrientedPractics.Services;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -8,7 +10,6 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using ObjectOrientedPractics.Model.Enums;
 
 namespace ObjectOrientedPractics.View.Tabs
 {
@@ -27,11 +28,24 @@ namespace ObjectOrientedPractics.View.Tabs
         /// </summary>
         private Item _currentItem;
 
+        /// <summary>
+        /// Список товаров, отображаемых в ListBox с учётом фильтра.
+        /// </summary>
+        private List<Item> _displayedItems = new List<Item>();
+
         public ItemsTab()
         {
             InitializeComponent();
             CategoryComboBox.DataSource = Enum.GetValues(typeof(Category));
             ClearFields();
+            OrderByComboBox.Items.AddRange(new object[]
+            {
+                "Name",
+                "Cost (Ascending)",
+                "Cost (Descending)"
+            });
+            OrderByComboBox.SelectedIndex = 0;
+
         }
 
         /// <summary>
@@ -128,8 +142,14 @@ namespace ObjectOrientedPractics.View.Tabs
             if (TryGetItemFromFields(out Item newItem))
             {
                 _items.Add(newItem);
-                ItemsListBox.Items.Add(newItem);
-                ItemsListBox.SelectedItem = newItem;
+                UpdateDisplayedItems();
+
+                int index = _displayedItems.IndexOf(newItem);
+                if (index >= 0)
+                {
+                    ItemsListBox.SelectedIndex = index;
+                }
+                ClearFields();
             }
         }
 
@@ -141,8 +161,7 @@ namespace ObjectOrientedPractics.View.Tabs
             if (ItemsListBox.SelectedItem is Item selected)
             {
                 _items.Remove(selected);
-                ItemsListBox.Items.Remove(selected);
-                ClearFields();
+                UpdateDisplayedItems();
             }
         }
 
@@ -184,10 +203,75 @@ namespace ObjectOrientedPractics.View.Tabs
             set
             {
                 _items = value ?? new List<Item>();
-                ItemsListBox.Items.Clear();
-                ItemsListBox.Items.AddRange(_items.ToArray());
-                ClearFields();
+                UpdateDisplayedItems();
             }
+        }
+
+        /// <summary>
+        /// Обработчик поиска.
+        /// </summary>
+        private void FindTextBox_TextChanged(object sender, EventArgs e)
+        {
+            UpdateDisplayedItems();
+        }
+
+        /// <summary>
+        /// Обновляет список отображаемых товаров с учётом поиска и сортировки.
+        /// </summary>
+        private void UpdateDisplayedItems()
+        {
+            Item selectedItem = ItemsListBox.SelectedItem as Item;
+
+            List<Item> filtered;
+            if (string.IsNullOrWhiteSpace(FindTextBox.Text))
+            {
+                filtered = new List<Item>(_items);
+            }
+            else
+            {
+                filtered = DataTools.Filter(
+                    _items,
+                    item => item.Name.Contains(FindTextBox.Text));
+            }
+
+            List<Item> sorted;
+            switch (OrderByComboBox.SelectedIndex)
+            {
+                case 1:
+                    sorted = DataTools.Sort(filtered, DataTools.SortByCostAscending);
+                    break;
+                case 2:
+                    sorted = DataTools.Sort(filtered, DataTools.SortByCostDescending);
+                    break;
+                default:
+                    sorted = DataTools.Sort(filtered, DataTools.SortByName);
+                    break;
+            }
+
+            _displayedItems = sorted;
+
+            ItemsListBox.Items.Clear();
+            foreach (Item item in _displayedItems)
+            {
+                ItemsListBox.Items.Add(item);
+            }
+
+            if (selectedItem != null)
+            {
+                int index = _displayedItems.IndexOf(selectedItem);
+                if (index >= 0)
+                {
+                    ItemsListBox.SelectedIndex = index;
+                }
+            }
+        }
+
+        /// <summary>
+        /// Обрабатывает смену способа сортировки.
+        /// </summary>
+        private void OrderByComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            UpdateDisplayedItems();
         }
     }
 }
