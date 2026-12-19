@@ -39,6 +39,21 @@ namespace ObjectOrientedPractics.Model
         private double _cost;
 
         /// <summary>
+        /// Событие изменения названия товара.
+        /// </summary>
+        public event EventHandler<EventArgs> NameChanged;
+
+        /// <summary>
+        /// Событие изменения стоимости товара.
+        /// </summary>
+        public event EventHandler<EventArgs> CostChanged;
+
+        /// <summary>
+        /// Событие изменения описания товара.
+        /// </summary>
+        public event EventHandler<EventArgs> InfoChanged;
+
+        /// <summary>
         /// Возвращает уникальный номер(id) товара.
         /// </summary>
         public int Id
@@ -47,43 +62,48 @@ namespace ObjectOrientedPractics.Model
         }
 
         /// <summary>
-        /// Возвращает название товара.
+        /// Возвращает и задаёт название товара.
         /// </summary>
         public string Name
-        { 
+        {
             get { return _name; }
-            private set
+            set
             {
                 ValueValidator.AssertStringOnLength(value, 200, nameof(Name));
+                if (_name == value) return;
                 _name = value;
+                NameChanged?.Invoke(this, EventArgs.Empty);
             }
         }
 
         /// <summary>
-        /// Возвращает описание товара.
+        /// Возвращает и задаёт описание товара.
         /// </summary>
         public string Info
         {
             get { return _info; }
-            private set 
+            set
             {
                 ValueValidator.AssertStringOnLength(value, 1000, nameof(Info));
+                if (_info == value) return;
                 _info = value;
-
+                InfoChanged?.Invoke(this, EventArgs.Empty);
             }
         }
 
         /// <summary>
-        /// Возвращает стоимость товара. Внутреннее значение ограничено диапазоном от 0 до 100 000.
+        /// Возвращает и задаёт стоимость товара.
         /// </summary>
         public double Cost
         {
             get { return _cost; }
-            private set
+            set
             {
                 if (value < 0 || value > 100000)
-                    throw new ArgumentException($"{nameof(Cost)} может быть от 0 до 100.000");
+                    throw new ArgumentException($"{nameof(Cost)} должен быть от 0 до 100 000.");
+                if (_cost == value) return;
                 _cost = value;
+                CostChanged?.Invoke(this, EventArgs.Empty);
             }
         }
 

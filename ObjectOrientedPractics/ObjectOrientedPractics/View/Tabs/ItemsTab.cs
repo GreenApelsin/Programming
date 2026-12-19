@@ -33,6 +33,11 @@ namespace ObjectOrientedPractics.View.Tabs
         /// </summary>
         private List<Item> _displayedItems = new List<Item>();
 
+        /// <summary>
+        /// Событие изменения списка товаров: добавление, удаление или редактирование.
+        /// </summary>
+        public event EventHandler<EventArgs> ItemsChanged;
+
         public ItemsTab()
         {
             InitializeComponent();
@@ -150,6 +155,7 @@ namespace ObjectOrientedPractics.View.Tabs
                     ItemsListBox.SelectedIndex = index;
                 }
                 ClearFields();
+                OnItemsChanged();
             }
         }
 
@@ -162,6 +168,7 @@ namespace ObjectOrientedPractics.View.Tabs
             {
                 _items.Remove(selected);
                 UpdateDisplayedItems();
+                OnItemsChanged();
             }
         }
 
@@ -188,7 +195,9 @@ namespace ObjectOrientedPractics.View.Tabs
             if (_currentItem == null) return;
             if (CategoryComboBox.SelectedItem is Category category)
             {
+                if (_currentItem.Category == category) return;
                 _currentItem.Category = category;
+                OnItemsChanged();
             }
         }
 
@@ -271,6 +280,14 @@ namespace ObjectOrientedPractics.View.Tabs
         private void OrderByComboBox_SelectedIndexChanged(object sender, EventArgs e)
         {
             UpdateDisplayedItems();
+        }
+
+        /// <summary>
+        /// Зажигает событие изменения списка товаров.
+        /// </summary>
+        private void OnItemsChanged()
+        {
+            ItemsChanged?.Invoke(this, EventArgs.Empty);
         }
     }
 }

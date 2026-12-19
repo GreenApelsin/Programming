@@ -1,6 +1,7 @@
 ﻿using ObjectOrientedPractics.Model;
 using ObjectOrientedPractics.Model.Enums;
 using ObjectOrientedPractics.Services;
+using ObjectOrientedPractics.View.Tabs;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -28,22 +29,39 @@ namespace ObjectOrientedPractics
             CartsTabControl.Items = _store.Items;
             CartsTabControl.Customers = _store.Customers;
             ordersTab1.Customers = _store.Customers;
+
+            ItemsTabControl.ItemsChanged += ItemsTab_ItemsChanged;
+            CustomersTabControl.CustomersChanged += CustomersTab_CustomersChanged;
+            CartsTabControl.OrderCreated += CartsTabControl_OrderCreated;
         }
 
+        /// <summary>
+        /// Обрабатывает изменение списка товаров на вкладке ItemsTab.
+        /// Обновляет данные на других вкладках.
+        /// </summary>
+        private void ItemsTab_ItemsChanged(object sender, EventArgs e)
+        {
+            CartsTabControl.RefreshData();
+            ordersTab1.RefreshData();
+        }
 
         /// <summary>
-        /// Обновляет данные у страницы корзины.
+        /// Обрабатывает изменение списка покупателей на вкладке CustomersTab.
+        /// Обновляет данные на других вкладках.
         /// </summary>
-        private void MainTabControl_SelectedIndexChanged(object sender, EventArgs e)
+        private void CustomersTab_CustomersChanged(object sender, EventArgs e)
         {
-            if (MainTabControl.SelectedTab == tabPage3)
-            {
-                CartsTabControl.RefreshData();
-            }
-            if (MainTabControl.SelectedTab == tabPage4)
-            {
-                ordersTab1.RefreshData();
-            }
+            CartsTabControl.RefreshData();
+            ordersTab1.RefreshData();
+        }
+
+        /// <summary>
+        /// Обрабатывает создание нового заказа на вкладке CartsTab.
+        /// Обновляет таблицу заказов.
+        /// </summary>
+        private void CartsTabControl_OrderCreated(object sender, EventArgs e)
+        {
+            ordersTab1.RefreshData();
         }
     }
 }

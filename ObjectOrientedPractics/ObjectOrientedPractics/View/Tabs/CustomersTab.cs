@@ -25,6 +25,11 @@ namespace ObjectOrientedPractics.View.Tabs
         private Customer _currentCustomer;
 
         /// <summary>
+        /// Событие изменения списка покупателей: добавление, удаление или редактирование.
+        /// </summary>
+        public event EventHandler<EventArgs> CustomersChanged;
+
+        /// <summary>
         /// Создает экземпляр класса <see cref="CustomersTab"/>.
         /// </summary>
         public CustomersTab()
@@ -119,6 +124,7 @@ namespace ObjectOrientedPractics.View.Tabs
                 CustomersListBox.SelectedItem = newCustomer;
                 ClearFields();
                 CustomersListBox.SelectedIndex = -1;
+                OnCustomersChanged();
             }
         }
 
@@ -132,6 +138,7 @@ namespace ObjectOrientedPractics.View.Tabs
                 _customers.Remove(selected);
                 CustomersListBox.Items.Remove(selected);
                 ClearFields();
+                OnCustomersChanged();
             }
         }
 
@@ -234,6 +241,14 @@ namespace ObjectOrientedPractics.View.Tabs
                 MessageBox.Show("Накопительную скидку удалить нельзя!", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
 
+        }
+
+        /// <summary>
+        /// Зажигает событие изменения списка покупателей.
+        /// </summary>
+        private void OnCustomersChanged()
+        {
+            CustomersChanged?.Invoke(this, EventArgs.Empty);
         }
     }
 }

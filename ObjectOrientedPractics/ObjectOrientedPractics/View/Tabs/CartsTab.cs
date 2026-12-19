@@ -34,6 +34,11 @@ namespace ObjectOrientedPractics.View.Tabs
         private Customer _currentCustomer;
 
         /// <summary>
+        /// Событие создания нового заказа.
+        /// </summary>
+        public event EventHandler<EventArgs> OrderCreated;
+
+        /// <summary>
         /// Создает экземпляр класса <see cref="CartsTab"/>.
         /// </summary>
         public CartsTab()
@@ -191,6 +196,7 @@ namespace ObjectOrientedPractics.View.Tabs
             _currentCustomer.Cart.Items.Clear();
             UpdateCartDisplay();
             UpdateDiscounts();
+            OnOrderCreated();
         }
 
         /// <summary>
@@ -247,6 +253,14 @@ namespace ObjectOrientedPractics.View.Tabs
         {
             // Откладываем пересчет, так как галочка меняет состояние после события
             this.BeginInvoke((MethodInvoker)delegate { UpdateTotals(); });
+        }
+
+        /// <summary>
+        /// Зажигает событие создания нового заказа.
+        /// </summary>
+        private void OnOrderCreated()
+        {
+            OrderCreated?.Invoke(this, EventArgs.Empty);
         }
     }
 }

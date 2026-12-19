@@ -43,7 +43,12 @@ namespace ObjectOrientedPractics.Model
         private string _apartment;
 
         /// <summary>
-        /// Возвращает и задаёт почтовый индекс покупателя. Должен быть шестизначным числом.
+        /// Событие изменения любого из свойств адреса.
+        /// </summary>
+        public event EventHandler<EventArgs> AddressChanged;
+
+        /// <summary>
+        /// Возвращает и задаёт почтовый индекс покупателя.
         /// </summary>
         public int Index
         {
@@ -51,15 +56,15 @@ namespace ObjectOrientedPractics.Model
             set
             {
                 if (value < 100000 || value > 999999)
-                {
                     throw new ArgumentException($"{nameof(Index)} должен быть шестизначным числом.");
-                }
+                if (_index == value) return;
                 _index = value;
+                AddressChanged?.Invoke(this, EventArgs.Empty);
             }
         }
 
         /// <summary>
-        /// Возвращает и задаёт страну/регион покупателя. Не более 50 символов.
+        /// Возвращает и задаёт страну/регион.
         /// </summary>
         public string Country
         {
@@ -67,12 +72,14 @@ namespace ObjectOrientedPractics.Model
             set
             {
                 ValueValidator.AssertStringOnLength(value, 50, nameof(Country));
+                if (_country == value) return;
                 _country = value;
+                AddressChanged?.Invoke(this, EventArgs.Empty);
             }
         }
 
         /// <summary>
-        /// Возвращает и задаёт город (населенный пункт) покупателя.
+        /// Возвращает и задаёт город.
         /// </summary>
         public string City
         {
@@ -80,12 +87,14 @@ namespace ObjectOrientedPractics.Model
             set
             {
                 ValueValidator.AssertStringOnLength(value, 50, nameof(City));
+                if (_city == value) return;
                 _city = value;
+                AddressChanged?.Invoke(this, EventArgs.Empty);
             }
         }
 
         /// <summary>
-        /// Возвращает и задаёт улицу покупателя.
+        /// Возвращает и задаёт улицу.
         /// </summary>
         public string Street
         {
@@ -93,12 +102,14 @@ namespace ObjectOrientedPractics.Model
             set
             {
                 ValueValidator.AssertStringOnLength(value, 100, nameof(Street));
+                if (_street == value) return;
                 _street = value;
+                AddressChanged?.Invoke(this, EventArgs.Empty);
             }
         }
 
         /// <summary>
-        /// Возвращает и задаёт номер дома покупателя.
+        /// Возвращает и задаёт номер дома.
         /// </summary>
         public string Building
         {
@@ -106,12 +117,14 @@ namespace ObjectOrientedPractics.Model
             set
             {
                 ValueValidator.AssertStringOnLength(value, 10, nameof(Building));
+                if (_building == value) return;
                 _building = value;
+                AddressChanged?.Invoke(this, EventArgs.Empty);
             }
         }
 
         /// <summary>
-        /// Возвращает и задаёт номер квартиры/помещения покупателя.
+        /// Возвращает и задаёт номер квартиры/помещения.
         /// </summary>
         public string Apartment
         {
@@ -119,7 +132,9 @@ namespace ObjectOrientedPractics.Model
             set
             {
                 ValueValidator.AssertStringOnLength(value, 10, nameof(Apartment));
+                if (_apartment == value) return;
                 _apartment = value;
+                AddressChanged?.Invoke(this, EventArgs.Empty);
             }
         }
 
